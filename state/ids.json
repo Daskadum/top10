@@ -107,6 +107,12 @@
   "tmdb_id": 1050981,
   "year": 2026
  },
+ "movie|bobby lee finally": {
+  "id_match": "exact",
+  "imdb_id": "tt39367834",
+  "tmdb_id": 1824693,
+  "year": 2026
+ },
  "movie|body of lies": {
   "id_match": "exact",
   "imdb_id": "tt0758774",
@@ -455,6 +461,12 @@
   "tmdb_id": 1137844,
   "year": 2026
  },
+ "movie|meet the fockers": {
+  "id_match": "exact",
+  "imdb_id": "tt0290002",
+  "tmdb_id": 693,
+  "year": 2004
+ },
  "movie|meet the parents": {
   "id_match": "exact",
   "imdb_id": "tt0212338",
@@ -581,6 +593,12 @@
   "tmdb_id": 1367642,
   "year": 2026
  },
+ "movie|runner": {
+  "id_match": "exact",
+  "imdb_id": "tt31349844",
+  "tmdb_id": 1377237,
+  "year": 2026
+ },
  "movie|rush hour": {
   "id_match": "exact",
   "imdb_id": "tt0120812",
@@ -645,6 +663,12 @@
   "id_match": "exact",
   "imdb_id": "tt47791876",
   "tmdb_id": 1780407,
+  "year": 2026
+ },
+ "movie|spongebob squarepants merry christmas mr plankton": {
+  "id_match": "exact",
+  "imdb_id": "tt44866108",
+  "tmdb_id": 1723884,
   "year": 2026
  },
  "movie|steps": {
@@ -1378,6 +1402,12 @@
   "imdb_id": "tt2861424",
   "tmdb_id": 60625,
   "year": 2013
+ },
+ "tv|santa clauses": {
+  "id_match": "exact",
+  "imdb_id": "tt17047510",
+  "tmdb_id": 155631,
+  "year": 2022
  },
  "tv|saturday night live": {
   "id_match": "exact",

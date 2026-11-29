@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:37:32-05:00",
+ "generated_at": "2026-11-28T21:06:42-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -441,6 +441,15 @@
     "items": [
      {
       "rank": 1,
+      "title": "Runner",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt31349844",
+      "tmdb_id": 1377237,
+      "id_match": "exact"
+     },
+     {
+      "rank": 2,
       "title": "The Hunger Games",
       "season": null,
       "year": 2012,
@@ -449,21 +458,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "title": "The Hunger Games: Catching Fire",
       "season": null,
       "year": 2013,
       "imdb_id": "tt1951264",
       "tmdb_id": 101299,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
-      "title": "National Lampoon's Christmas Vacation",
-      "season": null,
-      "year": 1989,
-      "imdb_id": "tt0097958",
-      "tmdb_id": 5825,
       "id_match": "exact"
      },
      {
@@ -486,6 +486,15 @@
      },
      {
       "rank": 6,
+      "title": "National Lampoon's Christmas Vacation",
+      "season": null,
+      "year": 1989,
+      "imdb_id": "tt0097958",
+      "tmdb_id": 5825,
+      "id_match": "exact"
+     },
+     {
+      "rank": 7,
       "title": "The Hunger Games: Mockingjay - Part 2",
       "season": null,
       "year": 2015,
@@ -494,21 +503,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "The Holiday",
       "season": null,
       "year": 2006,
       "imdb_id": "tt0457939",
       "tmdb_id": 1581,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
-      "title": "A Christmas Story",
-      "season": null,
-      "year": 1983,
-      "imdb_id": "tt0085334",
-      "tmdb_id": 850,
       "id_match": "exact"
      },
      {
@@ -522,11 +522,11 @@
      },
      {
       "rank": 10,
-      "title": "A Bad Moms Christmas",
+      "title": "Bobby Lee: Finally",
       "season": null,
-      "year": 2017,
-      "imdb_id": "tt6359956",
-      "tmdb_id": 431530,
+      "year": 2026,
+      "imdb_id": "tt39367834",
+      "tmdb_id": 1824693,
       "id_match": "exact"
      }
     ]
@@ -717,6 +717,15 @@
       "id_match": "exact"
      },
      {
+      "rank": 9,
+      "title": "National Lampoon's Christmas Vacation",
+      "season": null,
+      "year": 1989,
+      "imdb_id": "tt0097958",
+      "tmdb_id": 5825,
+      "id_match": "exact"
+     },
+     {
       "rank": 10,
       "title": "Home Alone 3",
       "season": null,
@@ -781,6 +790,15 @@
       "id_match": "exact"
      },
      {
+      "rank": 6,
+      "title": "The Santa Clauses",
+      "season": null,
+      "year": 2022,
+      "imdb_id": "tt17047510",
+      "tmdb_id": 155631,
+      "id_match": "exact"
+     },
+     {
       "rank": 7,
       "title": "Loki",
       "season": null,
@@ -826,7 +844,7 @@
    "movies": {
     "source_url": "https://streamscope.app/max",
     "period": [
-     "2026-11-28",
+     null,
      "2026-11-28"
     ],
     "stale": false,
@@ -926,7 +944,7 @@
    "series": {
     "source_url": "https://streamscope.app/max",
     "period": [
-     "2026-11-28",
+     null,
      "2026-11-28"
     ],
     "stale": false,
@@ -1011,6 +1029,15 @@
       "imdb_id": "tt9170070",
       "tmdb_id": 90046,
       "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "I Want To Kill My Boss",
+      "season": null,
+      "year": 2026,
+      "imdb_id": null,
+      "tmdb_id": 343244,
+      "id_match": "exact"
      }
     ]
    }
@@ -1047,11 +1074,11 @@
      },
      {
       "rank": 3,
-      "title": "One Mile: Chapter One",
+      "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt24326458",
-      "tmdb_id": 1327688,
+      "imdb_id": "tt44866108",
+      "tmdb_id": 1723884,
       "id_match": "exact"
      },
      {
@@ -1311,6 +1338,15 @@
       "year": 2019,
       "imdb_id": "tt5113040",
       "tmdb_id": 412117,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Meet the Fockers",
+      "season": null,
+      "year": 2004,
+      "imdb_id": "tt0290002",
+      "tmdb_id": 693,
       "id_match": "exact"
      }
     ]
