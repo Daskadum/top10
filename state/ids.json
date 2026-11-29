@@ -443,6 +443,12 @@
   "tmdb_id": 1131943,
   "year": 2026
  },
+ "movie|magic faraway tree": {
+  "id_match": "exact",
+  "imdb_id": "tt7734244",
+  "tmdb_id": 1140521,
+  "year": 2026
+ },
  "movie|masterplan": {
   "id_match": "exact",
   "imdb_id": "tt38672588",
@@ -478,6 +484,30 @@
   "imdb_id": "tt12299608",
   "tmdb_id": 696506,
   "year": 2025
+ },
+ "movie|mickey and minnie wish upon a christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt15708426",
+  "tmdb_id": 864390,
+  "year": 2021
+ },
+ "movie|mickey and the very many christmases": {
+  "id_match": "exact",
+  "imdb_id": "tt34614991",
+  "tmdb_id": 1389038,
+  "year": 2024
+ },
+ "movie|mickey saves christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt22899102",
+  "tmdb_id": 1037929,
+  "year": 2022
+ },
+ "movie|mickeys home alone": {
+  "id_match": "exact",
+  "imdb_id": "tt43589736",
+  "tmdb_id": 1715686,
+  "year": 2026
  },
  "movie|minions and monsters": {
   "id_match": "exact",
@@ -711,6 +741,12 @@
   "id_match": "exact",
   "imdb_id": "tt29355505",
   "tmdb_id": 1084244,
+  "year": 2026
+ },
+ "movie|tuner": {
+  "id_match": "exact",
+  "imdb_id": "tt33296751",
+  "tmdb_id": 1340206,
   "year": 2026
  },
  "movie|twister": {
