@@ -1259,6 +1259,12 @@
   "tmdb_id": 290856,
   "year": 2026
  },
+ "tv|mickeys christmas tales": {
+  "id_match": "exact",
+  "imdb_id": "tt29768327",
+  "tmdb_id": 234560,
+  "year": 2023
+ },
  "tv|miraculous tales of ladybug and cat noir": {
   "id_match": "exact",
   "imdb_id": "tt2580046",
