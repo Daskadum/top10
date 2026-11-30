@@ -155,6 +155,12 @@
   "tmdb_id": 1822873,
   "year": 2026
  },
+ "movie|dasher": {
+  "id_match": "exact",
+  "imdb_id": "tt37232950",
+  "tmdb_id": 1817736,
+  "year": 2026
+ },
  "movie|day after tomorrow": {
   "id_match": "exact",
   "imdb_id": "tt0319262",
@@ -304,6 +310,12 @@
   "imdb_id": "tt0457939",
   "tmdb_id": 1581,
   "year": 2006
+ },
+ "movie|holiday ever after a disney world wish come true": {
+  "id_match": "exact",
+  "imdb_id": "tt39126701",
+  "tmdb_id": 1594516,
+  "year": 2026
  },
  "movie|home alone": {
   "id_match": "exact",
@@ -555,6 +567,12 @@
   "id_match": "exact",
   "imdb_id": "tt37287335",
   "tmdb_id": 1339713,
+  "year": 2026
+ },
+ "movie|on the last day of christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt42940046",
+  "tmdb_id": 1828828,
   "year": 2026
  },
  "movie|one mile chapter one": {
