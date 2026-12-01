@@ -713,6 +713,12 @@
   "tmdb_id": 1780407,
   "year": 2026
  },
+ "movie|spirited": {
+  "id_match": "exact",
+  "imdb_id": "tt10999120",
+  "tmdb_id": 632856,
+  "year": 2022
+ },
  "movie|spongebob squarepants merry christmas mr plankton": {
   "id_match": "exact",
   "imdb_id": "tt44866108",
