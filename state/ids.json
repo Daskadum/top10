@@ -53,6 +53,12 @@
   "tmdb_id": 1727734,
   "year": 2026
  },
+ "movie|all for christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt39201392",
+  "tmdb_id": 1599329,
+  "year": 2026
+ },
  "movie|all the pretty horses": {
   "id_match": "exact",
   "imdb_id": "tt0149624",
@@ -377,6 +383,12 @@
   "tmdb_id": 695721,
   "year": 2023
  },
+ "movie|insidious out of the further": {
+  "id_match": "exact",
+  "imdb_id": "tt32393988",
+  "tmdb_id": 1291595,
+  "year": 2026
+ },
  "movie|invite": {
   "id_match": "exact",
   "imdb_id": "tt14173636",
@@ -551,6 +563,12 @@
   "tmdb_id": 585,
   "year": 2001
  },
+ "movie|mosquito bowl": {
+  "id_match": "exact",
+  "imdb_id": "tt36413910",
+  "tmdb_id": 1458300,
+  "year": 2026
+ },
  "movie|national lampoons christmas vacation": {
   "id_match": "exact",
   "imdb_id": "tt0097958",
@@ -641,6 +659,12 @@
   "tmdb_id": 1367642,
   "year": 2026
  },
+ "movie|rob lowe the outsider": {
+  "id_match": "exact",
+  "imdb_id": "tt47597255",
+  "tmdb_id": 1802703,
+  "year": 2026
+ },
  "movie|runner": {
   "id_match": "exact",
   "imdb_id": "tt31349844",
@@ -711,6 +735,12 @@
   "id_match": "exact",
   "imdb_id": "tt47791876",
   "tmdb_id": 1780407,
+  "year": 2026
+ },
+ "movie|spiderman brand new day": {
+  "id_match": "exact",
+  "imdb_id": "tt22084616",
+  "tmdb_id": 969681,
   "year": 2026
  },
  "movie|spirited": {
@@ -1109,6 +1139,12 @@
   "tmdb_id": 1668,
   "year": 1994
  },
+ "tv|from": {
+  "id_match": "exact",
+  "imdb_id": "tt9813792",
+  "tmdb_id": 124364,
+  "year": 2022
+ },
  "tv|game of thrones": {
   "id_match": "exact",
   "imdb_id": "tt0944947",
@@ -1199,6 +1235,12 @@
   "tmdb_id": 68598,
   "year": 2014
  },
+ "tv|hunting wives": {
+  "id_match": "exact",
+  "imdb_id": "tt31038430",
+  "tmdb_id": 244447,
+  "year": 2025
+ },
  "tv|kardashians": {
   "id_match": "exact",
   "imdb_id": "tt15791630",
@@ -1276,6 +1318,12 @@
   "imdb_id": "tt50141720",
   "tmdb_id": 342695,
   "year": 2026
+ },
+ "tv|mark robers crunchlabs": {
+  "id_match": "exact",
+  "imdb_id": "tt39053780",
+  "tmdb_id": 306074,
+  "year": 2025
  },
  "tv|marshals": {
   "id_match": "exact",
@@ -1469,6 +1517,12 @@
   "tmdb_id": 60625,
   "year": 2013
  },
+ "tv|salishs 12 games of christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt50366235",
+  "tmdb_id": 341600,
+  "year": 2026
+ },
  "tv|santa clauses": {
   "id_match": "exact",
   "imdb_id": "tt17047510",
@@ -1600,6 +1654,12 @@
   "imdb_id": "tt13875494",
   "tmdb_id": 211288,
   "year": 2024
+ },
+ "tv|trials of karen read": {
+  "id_match": "exact",
+  "imdb_id": "tt33004920",
+  "tmdb_id": 340615,
+  "year": 2026
  },
  "tv|tulsa king": {
   "id_match": "exact",

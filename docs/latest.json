@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:57:28-05:00",
+ "generated_at": "2026-12-02T02:01:05-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -8,31 +8,13 @@
    "movies": {
     "source_url": "https://www.netflix.com/tudum/top10/",
     "period": [
-     "2026-11-16",
-     "2026-11-22"
+     "2026-11-23",
+     "2026-11-29"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Guarding Stars",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt6611324",
-      "tmdb_id": 1551025,
-      "id_match": "exact"
-     },
-     {
-      "rank": 2,
-      "title": "Heartland",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt38213251",
-      "tmdb_id": 1543469,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "Steps",
       "season": null,
       "year": 2026,
@@ -41,7 +23,34 @@
       "id_match": "exact"
      },
      {
+      "rank": 2,
+      "title": "Guarding Stars",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt6611324",
+      "tmdb_id": 1551025,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
+      "title": "The Mosquito Bowl",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt36413910",
+      "tmdb_id": 1458300,
+      "id_match": "exact"
+     },
+     {
       "rank": 4,
+      "title": "Spider-Man: Brand New Day",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt22084616",
+      "tmdb_id": 969681,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
       "title": "Dr. Seuss' The Grinch",
       "season": null,
       "year": 2020,
@@ -50,16 +59,34 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 5,
-      "title": "Russell Brand: Open Secret",
+      "rank": 6,
+      "title": "All for Christmas",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt50969289",
-      "tmdb_id": 1823907,
+      "imdb_id": "tt39201392",
+      "tmdb_id": 1599329,
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
+      "title": "Rob Lowe: The Outsider",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt47597255",
+      "tmdb_id": 1802703,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "Heartland",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt38213251",
+      "tmdb_id": 1543469,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
       "title": "Despicable Me 4",
       "season": null,
       "year": 2024,
@@ -68,39 +95,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
-      "title": "Obsession",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt37287335",
-      "tmdb_id": 1339713,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
-      "title": "The Gospel of Christmas",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt38420997",
-      "tmdb_id": 1559980,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "Allen",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt37675123",
-      "tmdb_id": 1518204,
-      "id_match": "exact"
-     },
-     {
       "rank": 10,
-      "title": "How the Grinch Stole Christmas",
+      "title": "Insidious: Out of the Further",
       "season": null,
-      "year": 2000,
-      "imdb_id": "tt0170016",
-      "tmdb_id": 8871,
+      "year": 2026,
+      "imdb_id": "tt32393988",
+      "tmdb_id": 1291595,
       "id_match": "exact"
      }
     ]
@@ -108,13 +108,23 @@
    "series": {
     "source_url": "https://www.netflix.com/tudum/top10/tv",
     "period": [
-     "2026-11-16",
-     "2026-11-22"
+     "2026-11-23",
+     "2026-11-29"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
+      "title": "The Trials of Karen Read",
+      "season": 1,
+      "year": 2026,
+      "imdb_id": "tt33004920",
+      "tmdb_id": 340615,
+      "id_match": "exact",
+      "raw_title": "The Trials of Karen Read: Season 1"
+     },
+     {
+      "rank": 2,
       "title": "The Body",
       "season": 1,
       "year": 2026,
@@ -124,7 +134,66 @@
       "raw_title": "The Body: Season 1"
      },
      {
-      "rank": 2,
+      "rank": 3,
+      "title": "From",
+      "season": 1,
+      "year": 2022,
+      "imdb_id": "tt9813792",
+      "tmdb_id": 124364,
+      "id_match": "exact",
+      "raw_title": "From: Season 1"
+     },
+     {
+      "rank": 4,
+      "title": "The Hunting Wives",
+      "season": 2,
+      "year": 2025,
+      "imdb_id": "tt31038430",
+      "tmdb_id": 244447,
+      "id_match": "exact",
+      "raw_title": "The Hunting Wives: Season 2"
+     },
+     {
+      "rank": 5,
+      "title": "Nate Bargatze: Good For Nathan",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 6,
+      "title": "Salish's 12 Games of Christmas",
+      "season": 1,
+      "year": 2026,
+      "imdb_id": "tt50366235",
+      "tmdb_id": 341600,
+      "id_match": "exact",
+      "raw_title": "Salish's 12 Games of Christmas: Season 1"
+     },
+     {
+      "rank": 7,
+      "title": "Danny Go!",
+      "season": 3,
+      "year": 2019,
+      "imdb_id": "tt13158394",
+      "tmdb_id": 258124,
+      "id_match": "exact",
+      "raw_title": "Danny Go!: Season 3"
+     },
+     {
+      "rank": 8,
+      "title": "Mark Rober's CrunchLabs",
+      "season": 6,
+      "year": 2025,
+      "imdb_id": "tt39053780",
+      "tmdb_id": 306074,
+      "id_match": "exact",
+      "raw_title": "Mark Rober's CrunchLabs: Season 6"
+     },
+     {
+      "rank": 9,
       "title": "Black Doves",
       "season": 2,
       "year": 2024,
@@ -134,84 +203,14 @@
       "raw_title": "Black Doves: Season 2"
      },
      {
-      "rank": 3,
+      "rank": 10,
       "title": "Raw",
       "season": null,
       "year": 1993,
       "imdb_id": "tt0185103",
       "tmdb_id": 4656,
       "id_match": "exact",
-      "raw_title": "Raw: 2026 - November 16, 2026"
-     },
-     {
-      "rank": 4,
-      "title": "Taken: Natalee Holloway",
-      "season": 1,
-      "year": 2026,
-      "imdb_id": "tt43681696",
-      "tmdb_id": 338684,
-      "id_match": "exact",
-      "raw_title": "Taken: Natalee Holloway: Season 1"
-     },
-     {
-      "rank": 5,
-      "title": "Doozie's Doghouse",
-      "season": 1,
-      "year": 2026,
-      "imdb_id": "tt47596905",
-      "tmdb_id": 336478,
-      "id_match": "exact",
-      "raw_title": "Doozie's Doghouse: Season 1"
-     },
-     {
-      "rank": 6,
-      "title": "Black Doves",
-      "season": 1,
-      "year": 2024,
-      "imdb_id": "tt27995113",
-      "tmdb_id": 225385,
-      "id_match": "exact",
-      "raw_title": "Black Doves: Season 1"
-     },
-     {
-      "rank": 7,
-      "title": "Danny Go!",
-      "season": 2,
-      "year": 2019,
-      "imdb_id": "tt13158394",
-      "tmdb_id": 258124,
-      "id_match": "exact",
-      "raw_title": "Danny Go!: Season 2"
-     },
-     {
-      "rank": 8,
-      "title": "Power",
-      "season": 1,
-      "year": 2014,
-      "imdb_id": "tt3281796",
-      "tmdb_id": 54650,
-      "id_match": "exact",
-      "raw_title": "Power: Season 1"
-     },
-     {
-      "rank": 9,
-      "title": "Nobody Wants This",
-      "season": 3,
-      "year": 2024,
-      "imdb_id": "tt26933824",
-      "tmdb_id": 250923,
-      "id_match": "exact",
-      "raw_title": "Nobody Wants This: Season 3"
-     },
-     {
-      "rank": 10,
-      "title": "Danny Go!",
-      "season": 1,
-      "year": 2019,
-      "imdb_id": "tt13158394",
-      "tmdb_id": 258124,
-      "id_match": "exact",
-      "raw_title": "Danny Go!: Season 1"
+      "raw_title": "Raw: 2026 - November 23, 2026"
      }
     ]
    }
@@ -434,8 +433,8 @@
    "movies": {
     "source_url": "https://www.hulu.com/hub/movies/collections/10022",
     "period": [
-     "2026-12-01",
-     "2026-12-01"
+     "2026-12-02",
+     "2026-12-02"
     ],
     "stale": false,
     "items": [
@@ -534,8 +533,8 @@
    "series": {
     "source_url": "https://www.hulu.com/hub/tv/collections/9979",
     "period": [
-     "2026-12-01",
-     "2026-12-01"
+     "2026-12-02",
+     "2026-12-02"
     ],
     "stale": false,
     "items": [
@@ -755,6 +754,15 @@
      },
      {
       "rank": 2,
+      "title": "Family Guy The Peter Clause",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 3,
       "title": "VisionQuest",
       "season": null,
       "year": 2026,
@@ -763,7 +771,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "title": "Dancing with the Stars",
       "season": null,
       "year": 2005,
@@ -772,7 +780,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "title": "Mickey's Christmas Tales",
       "season": null,
       "year": 2023,
@@ -781,25 +789,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "Big City Greens",
-      "season": null,
-      "year": 2018,
-      "imdb_id": "tt7165904",
-      "tmdb_id": 80587,
-      "id_match": "exact"
-     },
-     {
       "rank": 6,
-      "title": "The Remarried Empress",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39325975",
-      "tmdb_id": 279246,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "Loki",
       "season": null,
       "year": 2021,
@@ -808,30 +798,39 @@
       "id_match": "exact"
      },
      {
+      "rank": 7,
+      "title": "Big City Greens",
+      "season": null,
+      "year": 2018,
+      "imdb_id": "tt7165904",
+      "tmdb_id": 80587,
+      "id_match": "exact"
+     },
+     {
       "rank": 8,
-      "title": "Coven Academy",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt36064406",
-      "tmdb_id": 298505,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "The Kardashians",
-      "season": null,
-      "year": 2022,
-      "imdb_id": "tt15791630",
-      "tmdb_id": 154521,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
       "title": "The Santa Clauses",
       "season": null,
       "year": 2022,
       "imdb_id": "tt17047510",
       "tmdb_id": 155631,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "The Remarried Empress",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39325975",
+      "tmdb_id": 279246,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "The Kardashians",
+      "season": null,
+      "year": 2022,
+      "imdb_id": "tt15791630",
+      "tmdb_id": 154521,
       "id_match": "exact"
      }
     ]
@@ -1254,8 +1253,8 @@
    "movies": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-01",
-     "2026-12-01"
+     "2026-12-02",
+     "2026-12-02"
     ],
     "stale": false,
     "items": [
@@ -1354,8 +1353,8 @@
    "series": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-01",
-     "2026-12-01"
+     "2026-12-02",
+     "2026-12-02"
     ],
     "stale": false,
     "items": [
