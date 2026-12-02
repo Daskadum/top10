@@ -215,6 +215,12 @@
   "tmdb_id": 1101383,
   "year": 2026
  },
+ "movie|f1": {
+  "id_match": "exact",
+  "imdb_id": "tt16311594",
+  "tmdb_id": 911430,
+  "year": 2025
+ },
  "movie|final destination bloodlines": {
   "id_match": "exact",
   "imdb_id": "tt9619824",
@@ -929,6 +935,12 @@
   "tmdb_id": 306179,
   "year": 2026
  },
+ "tv|bad monkey": {
+  "id_match": "exact",
+  "imdb_id": "tt15203646",
+  "tmdb_id": 130853,
+  "year": 2024
+ },
  "tv|below": {
   "id_match": "exact",
   "imdb_id": "tt35934755",
@@ -1078,6 +1090,12 @@
   "imdb_id": "tt13158394",
   "tmdb_id": 258124,
   "year": 2019
+ },
+ "tv|deadly women 20": {
+  "id_match": "exact",
+  "imdb_id": "tt51991551",
+  "tmdb_id": 341780,
+  "year": 2026
  },
  "tv|dexter resurrection": {
   "id_match": "exact",
