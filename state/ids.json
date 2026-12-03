@@ -143,6 +143,12 @@
   "tmdb_id": 13673,
   "year": 2004
  },
+ "movie|clashing through the snow": {
+  "id_match": "exact",
+  "imdb_id": "tt39316936",
+  "tmdb_id": 1611767,
+  "year": 2026
+ },
  "movie|coco": {
   "id_match": "exact",
   "imdb_id": "tt2380307",
@@ -177,6 +183,12 @@
   "id_match": "exact",
   "imdb_id": "tt32273171",
   "tmdb_id": 1284465,
+  "year": 2026
+ },
+ "movie|deputy": {
+  "id_match": "exact",
+  "imdb_id": "tt29494959",
+  "tmdb_id": 1291366,
   "year": 2026
  },
  "movie|despicable me": {
@@ -311,6 +323,12 @@
   "tmdb_id": 1551025,
   "year": 2026
  },
+ "movie|heal with the princess of wales": {
+  "id_match": "exact",
+  "imdb_id": "tt51875522",
+  "tmdb_id": 1841488,
+  "year": 2026
+ },
  "movie|heartland": {
   "id_match": "exact",
   "imdb_id": "tt38213251",
@@ -394,6 +412,12 @@
   "imdb_id": "tt32393988",
   "tmdb_id": 1291595,
   "year": 2026
+ },
+ "movie|interstellar": {
+  "id_match": "exact",
+  "imdb_id": "tt0816692",
+  "tmdb_id": 157336,
+  "year": 2014
  },
  "movie|invite": {
   "id_match": "exact",
@@ -977,6 +1001,12 @@
   "tmdb_id": 225385,
   "year": 2024
  },
+ "tv|blade runner 2099": {
+  "id_match": "exact",
+  "imdb_id": "tt18224594",
+  "tmdb_id": 171802,
+  "year": 2026
+ },
  "tv|bobbys triple threat": {
   "id_match": "exact",
   "imdb_id": "tt21832348",
@@ -1023,6 +1053,12 @@
   "id_match": "exact",
   "imdb_id": "tt33248156",
   "tmdb_id": 291431,
+  "year": 2025
+ },
+ "tv|celebrity weakest link": {
+  "id_match": "exact",
+  "imdb_id": "tt36933506",
+  "tmdb_id": 297005,
   "year": 2025
  },
  "tv|chicago fire": {
