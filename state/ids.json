@@ -83,6 +83,12 @@
   "tmdb_id": 1118031,
   "year": 2024
  },
+ "movie|assassins creed": {
+  "id_match": "exact",
+  "imdb_id": "tt2094766",
+  "tmdb_id": 121856,
+  "year": 2016
+ },
  "movie|avengers endgame": {
   "id_match": "exact",
   "imdb_id": "tt4154796",
