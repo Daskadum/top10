@@ -521,6 +521,12 @@
   "tmdb_id": 454639,
   "year": 2026
  },
+ "movie|matchbox the movie": {
+  "id_match": "exact",
+  "imdb_id": "tt28498219",
+  "tmdb_id": 1148365,
+  "year": 2026
+ },
  "movie|mayday": {
   "id_match": "exact",
   "imdb_id": "tt28014327",
@@ -748,6 +754,12 @@
   "imdb_id": "tt5113040",
   "tmdb_id": 412117,
   "year": 2019
+ },
+ "movie|selma": {
+  "id_match": "exact",
+  "imdb_id": "tt1020072",
+  "tmdb_id": 273895,
+  "year": 2014
  },
  "movie|sing": {
   "id_match": "exact",
