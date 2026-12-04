@@ -137,6 +137,12 @@
   "tmdb_id": 1764131,
   "year": 2026
  },
+ "movie|by any means": {
+  "id_match": "exact",
+  "imdb_id": "tt34379051",
+  "tmdb_id": 1380417,
+  "year": 2026
+ },
  "movie|cat in the hat": {
   "id_match": "exact",
   "imdb_id": "tt2321555",
@@ -208,6 +214,12 @@
   "imdb_id": "tt7510222",
   "tmdb_id": 519182,
   "year": 2024
+ },
+ "movie|dog stars": {
+  "id_match": "exact",
+  "imdb_id": "tt21285562",
+  "tmdb_id": 1384216,
+  "year": 2026
  },
  "movie|dracula": {
   "id_match": "exact",
@@ -574,6 +586,12 @@
   "imdb_id": "tt43589736",
   "tmdb_id": 1715686,
   "year": 2026
+ },
+ "movie|mickeys once upon a christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt0238414",
+  "tmdb_id": 15400,
+  "year": 1999
  },
  "movie|minions and monsters": {
   "id_match": "exact",
@@ -982,6 +1000,12 @@
   "imdb_id": "tt15203646",
   "tmdb_id": 130853,
   "year": 2024
+ },
+ "tv|beat bobby flay": {
+  "id_match": "exact",
+  "imdb_id": "tt3205302",
+  "tmdb_id": 62481,
+  "year": 2013
  },
  "tv|below": {
   "id_match": "exact",
@@ -1588,6 +1612,12 @@
   "imdb_id": "tt2861424",
   "tmdb_id": 60625,
   "year": 2013
+ },
+ "tv|rivals": {
+  "id_match": "exact",
+  "imdb_id": "tt21906238",
+  "tmdb_id": 208921,
+  "year": 2024
  },
  "tv|salishs 12 games of christmas": {
   "id_match": "exact",
