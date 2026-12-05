@@ -89,6 +89,12 @@
   "tmdb_id": 121856,
   "year": 2016
  },
+ "movie|austin powers international man of mystery": {
+  "id_match": "exact",
+  "imdb_id": "tt0118655",
+  "tmdb_id": 816,
+  "year": 1997
+ },
  "movie|avengers endgame": {
   "id_match": "exact",
   "imdb_id": "tt4154796",
@@ -280,6 +286,12 @@
   "imdb_id": "tt0369436",
   "tmdb_id": 12193,
   "year": 2008
+ },
+ "movie|fraggle rock a holiday gift": {
+  "id_match": "exact",
+  "imdb_id": "tt50901529",
+  "tmdb_id": 1801852,
+  "year": 2026
  },
  "movie|frosty the snowman": {
   "id_match": "exact",
@@ -663,6 +675,12 @@
   "id_match": "exact",
   "imdb_id": "tt24326462",
   "tmdb_id": 1327690,
+  "year": 2026
+ },
+ "movie|one night only": {
+  "id_match": "exact",
+  "imdb_id": "tt37853455",
+  "tmdb_id": 1433367,
   "year": 2026
  },
  "movie|paw patrol the dino movie": {
@@ -1156,6 +1174,12 @@
   "imdb_id": "tt33270224",
   "tmdb_id": 303630,
   "year": 2026
+ },
+ "tv|dance moms a new era": {
+  "id_match": "exact",
+  "imdb_id": "tt32875185",
+  "tmdb_id": 258866,
+  "year": 2024
  },
  "tv|dancing with the stars": {
   "id_match": "exact",
