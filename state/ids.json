@@ -221,6 +221,18 @@
   "tmdb_id": 519182,
   "year": 2024
  },
+ "movie|diary of a wimpy kid christmas the getaway": {
+  "id_match": "exact",
+  "imdb_id": "tt48503221",
+  "tmdb_id": 1519780,
+  "year": 2026
+ },
+ "movie|die my love": {
+  "id_match": "exact",
+  "imdb_id": "tt9362736",
+  "tmdb_id": 1033148,
+  "year": 2025
+ },
  "movie|dog stars": {
   "id_match": "exact",
   "imdb_id": "tt21285562",
@@ -238,6 +250,12 @@
   "imdb_id": "tt37180686",
   "tmdb_id": 1596275,
   "year": 2026
+ },
+ "movie|dune": {
+  "id_match": "exact",
+  "imdb_id": "tt1160419",
+  "tmdb_id": 438631,
+  "year": 2021
  },
  "movie|elf": {
   "id_match": "exact",
@@ -1157,6 +1175,12 @@
   "tmdb_id": 298505,
   "year": 2026
  },
+ "tv|crime in progress": {
+  "id_match": "exact",
+  "imdb_id": "tt39219780",
+  "tmdb_id": 308762,
+  "year": 2026
+ },
  "tv|criminal minds": {
   "id_match": "exact",
   "imdb_id": "tt0452046",
@@ -1360,6 +1384,12 @@
   "imdb_id": "tt31038430",
   "tmdb_id": 244447,
   "year": 2025
+ },
+ "tv|its florida man": {
+  "id_match": "exact",
+  "imdb_id": "tt33745056",
+  "tmdb_id": 273801,
+  "year": 2024
  },
  "tv|kardashians": {
   "id_match": "exact",
