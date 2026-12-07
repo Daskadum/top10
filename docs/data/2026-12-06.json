@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:57:40-05:00",
+ "generated_at": "2026-12-06T21:34:32-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -723,6 +723,15 @@
       "imdb_id": "tt37232950",
       "tmdb_id": 1817736,
       "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Frosty the Snowman",
+      "season": null,
+      "year": 1969,
+      "imdb_id": "tt0064349",
+      "tmdb_id": 13675,
+      "id_match": "exact"
      }
     ]
    },
@@ -755,6 +764,15 @@
      {
       "rank": 3,
       "title": "Family Guy The Peter Clause",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 4,
+      "title": "Mickey Saves Christmas",
       "season": null,
       "year": null,
       "imdb_id": null,
@@ -850,12 +868,12 @@
      },
      {
       "rank": 3,
-      "title": "Seized",
+      "title": "I Want Your Sex",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt39132432",
-      "tmdb_id": 1596266,
-      "id_match": "ambiguous"
+      "imdb_id": "tt32332915",
+      "tmdb_id": 1288059,
+      "id_match": "exact"
      },
      {
       "rank": 4,
