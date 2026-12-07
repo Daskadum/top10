@@ -257,6 +257,12 @@
   "tmdb_id": 438631,
   "year": 2021
  },
+ "movie|dune part two": {
+  "id_match": "exact",
+  "imdb_id": "tt15239678",
+  "tmdb_id": 693134,
+  "year": 2024
+ },
  "movie|elf": {
   "id_match": "exact",
   "imdb_id": "tt0319343",
@@ -833,6 +839,12 @@
   "tmdb_id": 438695,
   "year": 2021
  },
+ "movie|sleepless": {
+  "id_match": "exact",
+  "imdb_id": "tt2072233",
+  "tmdb_id": 324542,
+  "year": 2017
+ },
  "movie|sniper the last stand": {
   "id_match": "exact",
   "imdb_id": "tt34910018",
@@ -1091,6 +1103,12 @@
   "tmdb_id": 171802,
   "year": 2026
  },
+ "tv|blue bloods": {
+  "id_match": "exact",
+  "imdb_id": "tt1595859",
+  "tmdb_id": 32692,
+  "year": 2010
+ },
  "tv|bobbys triple threat": {
   "id_match": "exact",
   "imdb_id": "tt21832348",
@@ -1125,6 +1143,12 @@
   "id_match": "exact",
   "imdb_id": "tt39943756",
   "tmdb_id": 303044,
+  "year": 2026
+ },
+ "tv|can you hide shaq": {
+  "id_match": "exact",
+  "imdb_id": "tt50873198",
+  "tmdb_id": 343625,
   "year": 2026
  },
  "tv|carrie": {
@@ -1283,6 +1307,12 @@
   "tmdb_id": 202297,
   "year": 2022
  },
+ "tv|frasier": {
+  "id_match": "exact",
+  "imdb_id": "tt0106004",
+  "tmdb_id": 3452,
+  "year": 1993
+ },
  "tv|friends": {
   "id_match": "exact",
   "imdb_id": "tt0108778",
@@ -1408,6 +1438,12 @@
   "imdb_id": "tt50816261",
   "tmdb_id": 341769,
   "year": 2026
+ },
+ "tv|king of queens": {
+  "id_match": "exact",
+  "imdb_id": "tt0165581",
+  "tmdb_id": 4238,
+  "year": 1998
  },
  "tv|last week tonight with john oliver": {
   "id_match": "exact",
