@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:59:20-05:00",
+ "generated_at": "2026-12-08T02:07:57-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -433,8 +433,8 @@
    "movies": {
     "source_url": "https://www.hulu.com/hub/movies/collections/10022",
     "period": [
-     "2026-12-07",
-     "2026-12-07"
+     "2026-12-08",
+     "2026-12-08"
     ],
     "stale": false,
     "items": [
@@ -485,15 +485,6 @@
      },
      {
       "rank": 6,
-      "title": "The Hunger Games",
-      "season": null,
-      "year": 2012,
-      "imdb_id": "tt1392170",
-      "tmdb_id": 70160,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "National Lampoon's Christmas Vacation",
       "season": null,
       "year": 1989,
@@ -502,16 +493,16 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "Die My Love",
+      "rank": 7,
+      "title": "The Hunger Games",
       "season": null,
-      "year": 2025,
-      "imdb_id": "tt9362736",
-      "tmdb_id": 1033148,
+      "year": 2012,
+      "imdb_id": "tt1392170",
+      "tmdb_id": 70160,
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 8,
       "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
       "season": null,
       "year": 2023,
@@ -520,12 +511,21 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
-      "title": "The Hunger Games: Mockingjay - Part 1",
+      "rank": 9,
+      "title": "Die My Love",
       "season": null,
-      "year": 2014,
-      "imdb_id": "tt1951265",
-      "tmdb_id": 131631,
+      "year": 2025,
+      "imdb_id": "tt9362736",
+      "tmdb_id": 1033148,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "The Hunger Games: Mockingjay - Part 2",
+      "season": null,
+      "year": 2015,
+      "imdb_id": "tt1951266",
+      "tmdb_id": 131634,
       "id_match": "exact"
      }
     ]
@@ -533,8 +533,8 @@
    "series": {
     "source_url": "https://www.hulu.com/hub/tv/collections/9979",
     "period": [
-     "2026-12-07",
-     "2026-12-07"
+     "2026-12-08",
+     "2026-12-08"
     ],
     "stale": false,
     "items": [
@@ -1048,7 +1048,7 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-07",
      "2026-12-07"
     ],
     "stale": false,
@@ -1148,7 +1148,7 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-07",
      "2026-12-07"
     ],
     "stale": false,
