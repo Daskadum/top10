@@ -467,6 +467,12 @@
   "tmdb_id": 1288059,
   "year": 2026
  },
+ "movie|in a holidaze": {
+  "id_match": "exact",
+  "imdb_id": "tt34691287",
+  "tmdb_id": 1588626,
+  "year": 2026
+ },
  "movie|insidious out of the further": {
   "id_match": "exact",
   "imdb_id": "tt32393988",
@@ -671,6 +677,12 @@
   "tmdb_id": 1458300,
   "year": 2026
  },
+ "movie|my brothers killer": {
+  "id_match": "exact",
+  "imdb_id": "tt39368485",
+  "tmdb_id": 1620040,
+  "year": 2026
+ },
  "movie|national lampoons christmas vacation": {
   "id_match": "exact",
   "imdb_id": "tt0097958",
@@ -749,6 +761,12 @@
   "tmdb_id": 146233,
   "year": 2013
  },
+ "movie|real steel": {
+  "id_match": "exact",
+  "imdb_id": "tt0433035",
+  "tmdb_id": 39254,
+  "year": 2011
+ },
  "movie|red one": {
   "id_match": "exact",
   "imdb_id": "tt14948432",
@@ -766,6 +784,18 @@
   "imdb_id": "tt33714084",
   "tmdb_id": 1367642,
   "year": 2026
+ },
+ "movie|rio": {
+  "id_match": "exact",
+  "imdb_id": "tt1436562",
+  "tmdb_id": 46195,
+  "year": 2011
+ },
+ "movie|rio 2": {
+  "id_match": "exact",
+  "imdb_id": "tt2357291",
+  "tmdb_id": 172385,
+  "year": 2014
  },
  "movie|rob lowe the outsider": {
   "id_match": "exact",
@@ -879,6 +909,12 @@
   "id_match": "exact",
   "imdb_id": "tt14413964",
   "tmdb_id": 1595124,
+  "year": 2026
+ },
+ "movie|super mario galaxy movie": {
+  "id_match": "exact",
+  "imdb_id": "tt28650488",
+  "tmdb_id": 1226863,
   "year": 2026
  },
  "movie|super troopers 3": {
@@ -1619,6 +1655,12 @@
   "tmdb_id": 333533,
   "year": 2026
  },
+ "tv|only murders in the building": {
+  "id_match": "exact",
+  "imdb_id": "tt11691774",
+  "tmdb_id": 107113,
+  "year": 2021
+ },
  "tv|oobah scams for a better tomorrow": {
   "id_match": "exact",
   "imdb_id": "tt50688819",
@@ -1799,6 +1841,12 @@
   "tmdb_id": 216562,
   "year": 2023
  },
+ "tv|spongebob squarepants": {
+  "id_match": "exact",
+  "imdb_id": "tt0206512",
+  "tmdb_id": 387,
+  "year": 1999
+ },
  "tv|st denis medical": {
   "id_match": "exact",
   "imdb_id": "tt21433690",
@@ -1859,6 +1907,12 @@
   "tmdb_id": 340615,
   "year": 2026
  },
+ "tv|trinity": {
+  "id_match": "exact",
+  "imdb_id": "tt37433759",
+  "tmdb_id": 294607,
+  "year": 2026
+ },
  "tv|tulsa king": {
   "id_match": "exact",
   "imdb_id": "tt16358384",
@@ -1894,6 +1948,12 @@
   "imdb_id": "tt17543592",
   "tmdb_id": 208569,
   "year": 2023
+ },
+ "tv|world war ii behind enemy lines": {
+  "id_match": "exact",
+  "imdb_id": "tt50986405",
+  "tmdb_id": 343798,
+  "year": 2026
  },
  "tv|yellowjackets": {
   "id_match": "exact",
