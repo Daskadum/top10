@@ -149,6 +149,12 @@
   "tmdb_id": 1380417,
   "year": 2026
  },
+ "movie|candy cane lane": {
+  "id_match": "exact",
+  "imdb_id": "tt21328106",
+  "tmdb_id": 1022964,
+  "year": 2023
+ },
  "movie|cat in the hat": {
   "id_match": "exact",
   "imdb_id": "tt2321555",
@@ -281,6 +287,12 @@
   "tmdb_id": 911430,
   "year": 2025
  },
+ "movie|family": {
+  "id_match": "exact",
+  "imdb_id": "tt2404311",
+  "tmdb_id": 112205,
+  "year": 2013
+ },
  "movie|final destination bloodlines": {
   "id_match": "exact",
   "imdb_id": "tt9619824",
@@ -316,6 +328,12 @@
   "imdb_id": "tt50901529",
   "tmdb_id": 1801852,
   "year": 2026
+ },
+ "movie|friday after next": {
+  "id_match": "exact",
+  "imdb_id": "tt0293815",
+  "tmdb_id": 10426,
+  "year": 2002
  },
  "movie|frosty the snowman": {
   "id_match": "exact",
@@ -569,6 +587,12 @@
   "tmdb_id": 1140521,
   "year": 2026
  },
+ "movie|man with the bag": {
+  "id_match": "exact",
+  "imdb_id": "tt16995302",
+  "tmdb_id": 1137888,
+  "year": 2026
+ },
  "movie|masterplan": {
   "id_match": "exact",
   "imdb_id": "tt38672588",
@@ -701,6 +725,12 @@
   "tmdb_id": 1339713,
   "year": 2026
  },
+ "movie|on the fort day of christmas a bobs burgers holiday short": {
+  "id_match": "exact",
+  "imdb_id": "tt43711668",
+  "tmdb_id": 1794619,
+  "year": 2026
+ },
  "movie|on the last day of christmas": {
   "id_match": "exact",
   "imdb_id": "tt42940046",
@@ -760,6 +790,12 @@
   "imdb_id": "tt1392214",
   "tmdb_id": 146233,
   "year": 2013
+ },
+ "movie|project hail mary": {
+  "id_match": "exact",
+  "imdb_id": "tt12042730",
+  "tmdb_id": 687163,
+  "year": 2026
  },
  "movie|real steel": {
   "id_match": "exact",
@@ -1331,6 +1367,12 @@
   "tmdb_id": 2140,
   "year": 1996
  },
+ "tv|fall and rise of reggie dinkins": {
+  "id_match": "exact",
+  "imdb_id": "tt36153709",
+  "tmdb_id": 291334,
+  "year": 2026
+ },
  "tv|fbi": {
   "id_match": "exact",
   "imdb_id": "tt7491982",
@@ -1631,6 +1673,12 @@
   "tmdb_id": 297025,
   "year": 2025
  },
+ "tv|nine to six": {
+  "id_match": "exact",
+  "imdb_id": "tt41743360",
+  "tmdb_id": 310209,
+  "year": 2026
+ },
  "tv|nobody wants this": {
   "id_match": "exact",
   "imdb_id": "tt26933824",
@@ -1666,6 +1714,12 @@
   "imdb_id": "tt50688819",
   "tmdb_id": 341164,
   "year": 2026
+ },
+ "tv|panchayat": {
+  "id_match": "exact",
+  "imdb_id": "tt12004706",
+  "tmdb_id": 101352,
+  "year": 2020
  },
  "tv|percy jackson and the olympians": {
   "id_match": "exact",
@@ -1864,6 +1918,12 @@
   "imdb_id": "tt13135714",
   "tmdb_id": 111834,
   "year": 2020
+ },
+ "tv|strike": {
+  "id_match": "exact",
+  "imdb_id": "tt4276618",
+  "tmdb_id": 72748,
+  "year": 2017
  },
  "tv|survivor": {
   "id_match": "exact",
