@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:41:21-05:00",
+ "generated_at": "2026-12-10T21:43:05-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -226,7 +226,7 @@
      "2026-11-30",
      "2026-12-06"
     ],
-    "stale": false,
+    "stale": true,
     "items": [
      {
       "rank": 1,
@@ -320,7 +320,8 @@
       "tmdb_id": 687163,
       "id_match": "exact"
      }
-    ]
+    ],
+    "error": "old data (ends 2025-12-06)"
    },
    "series": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
@@ -328,7 +329,7 @@
      "2026-11-30",
      "2026-12-06"
     ],
-    "stale": false,
+    "stale": true,
     "items": [
      {
       "rank": 1,
@@ -423,7 +424,8 @@
       "tmdb_id": 273207,
       "id_match": "exact"
      }
-    ]
+    ],
+    "error": "old data (ends 2025-12-06)"
    }
   },
   "hulu": {
@@ -458,15 +460,6 @@
      },
      {
       "rank": 3,
-      "title": "Runner",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt31349844",
-      "tmdb_id": 1377237,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
       "title": "The Holiday",
       "season": null,
       "year": 2006,
@@ -475,21 +468,30 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "The Hunger Games: Catching Fire",
+      "rank": 4,
+      "title": "Runner",
       "season": null,
-      "year": 2013,
-      "imdb_id": "tt1951264",
-      "tmdb_id": 101299,
+      "year": 2026,
+      "imdb_id": "tt31349844",
+      "tmdb_id": 1377237,
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 5,
       "title": "National Lampoon's Christmas Vacation",
       "season": null,
       "year": 1989,
       "imdb_id": "tt0097958",
       "tmdb_id": 5825,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "The Hunger Games: Catching Fire",
+      "season": null,
+      "year": 2013,
+      "imdb_id": "tt1951264",
+      "tmdb_id": 101299,
       "id_match": "exact"
      },
      {
@@ -503,6 +505,15 @@
      },
      {
       "rank": 8,
+      "title": "The Polar Express",
+      "season": null,
+      "year": 2004,
+      "imdb_id": "tt0338348",
+      "tmdb_id": 5255,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
       "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
       "season": null,
       "year": 2023,
@@ -511,21 +522,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "title": "The Hunger Games: Mockingjay - Part 2",
       "season": null,
       "year": 2015,
       "imdb_id": "tt1951266",
       "tmdb_id": 131634,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
-      "title": "The Hunger Games: Mockingjay - Part 1",
-      "season": null,
-      "year": 2014,
-      "imdb_id": "tt1951265",
-      "tmdb_id": 131631,
       "id_match": "exact"
      }
     ]
@@ -638,8 +640,8 @@
    "movies": {
     "source_url": "https://streamscope.app/disney-plus",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     "2026-12-10",
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
@@ -699,11 +701,11 @@
      },
      {
       "rank": 7,
-      "title": "The Dog Stars",
+      "title": "The Santa Clause 2",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt21285562",
-      "tmdb_id": 1384216,
+      "year": 2002,
+      "imdb_id": "tt0304669",
+      "tmdb_id": 9021,
       "id_match": "exact"
      },
      {
@@ -717,20 +719,20 @@
      },
      {
       "rank": 9,
-      "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+      "title": "The Santa Clause 3: The Escape Clause",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt43711668",
-      "tmdb_id": 1794619,
+      "year": 2006,
+      "imdb_id": "tt0452681",
+      "tmdb_id": 13767,
       "id_match": "exact"
      },
      {
       "rank": 10,
-      "title": "The Santa Clause 2",
+      "title": "Frosty the Snowman",
       "season": null,
-      "year": 2002,
-      "imdb_id": "tt0304669",
-      "tmdb_id": 9021,
+      "year": 1969,
+      "imdb_id": "tt0064349",
+      "tmdb_id": 13675,
       "id_match": "exact"
      }
     ]
@@ -738,85 +740,13 @@
    "series": {
     "source_url": "https://streamscope.app/disney-plus",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     "2026-12-10",
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Percy Jackson and the Olympians",
-      "season": null,
-      "year": 2023,
-      "imdb_id": "tt12324366",
-      "tmdb_id": 103540,
-      "id_match": "exact"
-     },
-     {
-      "rank": 2,
-      "title": "Family Guy The Peter Clause",
-      "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
-     },
-     {
-      "rank": 3,
-      "title": "Crime in Progress",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39219780",
-      "tmdb_id": 308762,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
-      "title": "Abbott Elementary",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt14218830",
-      "tmdb_id": 125935,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
-      "title": "Loki",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt9140554",
-      "tmdb_id": 84958,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
-      "title": "VisionQuest",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt23112594",
-      "tmdb_id": 213375,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
-      "title": "Mickey Saves Christmas",
-      "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
-     },
-     {
-      "rank": 8,
-      "title": "Mickey's Christmas Tales",
-      "season": null,
-      "year": 2023,
-      "imdb_id": "tt29768327",
-      "tmdb_id": 234560,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
       "title": "Only Murders in the Building",
       "season": null,
       "year": 2021,
@@ -825,12 +755,84 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
-      "title": "The Kardashians",
+      "rank": 2,
+      "title": "Percy Jackson and the Olympians",
       "season": null,
-      "year": 2022,
-      "imdb_id": "tt15791630",
-      "tmdb_id": 154521,
+      "year": 2023,
+      "imdb_id": "tt12324366",
+      "tmdb_id": 103540,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
+      "title": "Family Guy The Peter Clause",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 4,
+      "title": "Best Medicine",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt36885662",
+      "tmdb_id": 291084,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
+      "title": "Crime in Progress",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39219780",
+      "tmdb_id": 308762,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "Loki",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt9140554",
+      "tmdb_id": 84958,
+      "id_match": "exact"
+     },
+     {
+      "rank": 7,
+      "title": "VisionQuest",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt23112594",
+      "tmdb_id": 213375,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "The Circle",
+      "season": null,
+      "year": 2020,
+      "imdb_id": "tt9581768",
+      "tmdb_id": 97083,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Mickey's Christmas Tales",
+      "season": null,
+      "year": 2023,
+      "imdb_id": "tt29768327",
+      "tmdb_id": 234560,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Abbott Elementary",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt14218830",
+      "tmdb_id": 125935,
       "id_match": "exact"
      }
     ]
@@ -843,8 +845,8 @@
    "movies": {
     "source_url": "https://streamscope.app/max",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     "2026-12-10",
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
@@ -868,15 +870,6 @@
      },
      {
       "rank": 3,
-      "title": "Dune",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt1160419",
-      "tmdb_id": 438631,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
       "title": "My Brother's Killer",
       "season": null,
       "year": 2026,
@@ -885,7 +878,25 @@
       "id_match": "exact"
      },
      {
+      "rank": 4,
+      "title": "Dune",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt1160419",
+      "tmdb_id": 438631,
+      "id_match": "exact"
+     },
+     {
       "rank": 5,
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt32333324",
+      "tmdb_id": 1560520,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
       "title": "Dune: Part Two",
       "season": null,
       "year": 2024,
@@ -894,7 +905,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "title": "I Want Your Sex",
       "season": null,
       "year": 2026,
@@ -903,7 +914,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "National Lampoon's Christmas Vacation",
       "season": null,
       "year": 1989,
@@ -912,22 +923,13 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "title": "Christmas with the Kranks",
       "season": null,
       "year": 2004,
       "imdb_id": "tt0388419",
       "tmdb_id": 13673,
       "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "Seized",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39132432",
-      "tmdb_id": 1596266,
-      "id_match": "ambiguous"
      },
      {
       "rank": 10,
@@ -943,8 +945,8 @@
    "series": {
     "source_url": "https://streamscope.app/max",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     "2026-12-10",
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
@@ -959,15 +961,6 @@
      },
      {
       "rank": 2,
-      "title": "90 Day Fiancé: The Other Way",
-      "season": null,
-      "year": 2019,
-      "imdb_id": "tt9170070",
-      "tmdb_id": 90046,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "South Park",
       "season": null,
       "year": 1997,
@@ -976,25 +969,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
-      "title": "Sister Wives",
-      "season": null,
-      "year": 2010,
-      "imdb_id": "tt1721666",
-      "tmdb_id": 34045,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
-      "title": "Tournament of Champions: All-Star Christmas",
-      "season": null,
-      "year": 2025,
-      "imdb_id": "tt38866811",
-      "tmdb_id": 305016,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
+      "rank": 3,
       "title": "It's Florida, Man.",
       "season": null,
       "year": 2024,
@@ -1003,16 +978,16 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
-      "title": "Oobah: Scams for a Better Tomorrow",
+      "rank": 4,
+      "title": "Deadly Women 2.0",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt50688819",
-      "tmdb_id": 341164,
+      "imdb_id": "tt51991551",
+      "tmdb_id": 341780,
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 5,
       "title": "Holiday Baking Championship",
       "season": null,
       "year": 2014,
@@ -1021,21 +996,48 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
-      "title": "Strike",
+      "rank": 6,
+      "title": "My Big Fat Fabulous Life",
       "season": null,
-      "year": 2017,
-      "imdb_id": "tt4276618",
-      "tmdb_id": 72748,
+      "year": 2015,
+      "imdb_id": "tt4388486",
+      "tmdb_id": 69880,
+      "id_match": "exact"
+     },
+     {
+      "rank": 7,
+      "title": "Beat Bobby Flay",
+      "season": null,
+      "year": 2013,
+      "imdb_id": "tt3205302",
+      "tmdb_id": 62481,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "I Want To Kill My Boss",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt52845870",
+      "tmdb_id": 343244,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Andrew Tate: Toxic Empire",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt50289581",
+      "tmdb_id": 343245,
       "id_match": "exact"
      },
      {
       "rank": 10,
-      "title": "Deadly Women 2.0",
+      "title": "7 Little Johnstons",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt51991551",
-      "tmdb_id": 341780,
+      "year": 2015,
+      "imdb_id": "tt3746948",
+      "tmdb_id": 62543,
       "id_match": "exact"
      }
     ]
@@ -1048,8 +1050,8 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     null,
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
@@ -1073,15 +1075,6 @@
      },
      {
       "rank": 3,
-      "title": "Frosty the Snowman",
-      "season": null,
-      "year": 1969,
-      "imdb_id": "tt0064349",
-      "tmdb_id": 13675,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
       "title": "Bad Santa",
       "season": null,
       "year": 2003,
@@ -1090,34 +1083,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "Santa Claus is Comin' to Town",
-      "season": null,
-      "year": 1970,
-      "imdb_id": "tt0066327",
-      "tmdb_id": 13400,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
-      "title": "One Mile: Chapter One",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt24326458",
-      "tmdb_id": 1327688,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
-      "title": "One Mile: Chapter Two",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt24326462",
-      "tmdb_id": 1327690,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
+      "rank": 4,
       "title": "The Family",
       "season": null,
       "year": 2013,
@@ -1126,21 +1092,57 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
-      "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+      "rank": 5,
+      "title": "One Mile: Chapter One",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt44866108",
-      "tmdb_id": 1723884,
+      "imdb_id": "tt24326458",
+      "tmdb_id": 1327688,
       "id_match": "exact"
      },
      {
-      "rank": 10,
+      "rank": 6,
+      "title": "Sleepless",
+      "season": null,
+      "year": 2017,
+      "imdb_id": "tt2072233",
+      "tmdb_id": 324542,
+      "id_match": "exact"
+     },
+     {
+      "rank": 7,
       "title": "Bad Santa 2",
       "season": null,
       "year": 2016,
       "imdb_id": "tt1798603",
       "tmdb_id": 338964,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "In Time",
+      "season": null,
+      "year": 2011,
+      "imdb_id": "tt1637688",
+      "tmdb_id": 49530,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "One Mile: Chapter Two",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt24326462",
+      "tmdb_id": 1327690,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Frosty the Snowman",
+      "season": null,
+      "year": 1969,
+      "imdb_id": "tt0064349",
+      "tmdb_id": 13675,
       "id_match": "exact"
      }
     ]
@@ -1148,8 +1150,8 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     null,
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
@@ -1164,24 +1166,6 @@
      },
      {
       "rank": 2,
-      "title": "Tulsa King",
-      "season": null,
-      "year": 2022,
-      "imdb_id": "tt16358384",
-      "tmdb_id": 153312,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
-      "title": "Marshals",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt36849871",
-      "tmdb_id": 290856,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
       "title": "NCIS",
       "season": null,
       "year": 2003,
@@ -1190,25 +1174,16 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "Tracker",
+      "rank": 3,
+      "title": "Tulsa King",
       "season": null,
-      "year": 2024,
-      "imdb_id": "tt13875494",
-      "tmdb_id": 211288,
+      "year": 2022,
+      "imdb_id": "tt16358384",
+      "tmdb_id": 153312,
       "id_match": "exact"
      },
      {
-      "rank": 6,
-      "title": "FBI",
-      "season": null,
-      "year": 2018,
-      "imdb_id": "tt7491982",
-      "tmdb_id": 80748,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
+      "rank": 4,
       "title": "Everybody Loves Raymond",
       "season": null,
       "year": 1996,
@@ -1217,7 +1192,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 5,
       "title": "SpongeBob SquarePants",
       "season": null,
       "year": 1999,
@@ -1226,7 +1201,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 6,
       "title": "Criminal Minds",
       "season": null,
       "year": 2005,
@@ -1235,12 +1210,39 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
-      "title": "MobLand",
+      "rank": 7,
+      "title": "Marshals",
       "season": null,
-      "year": 2025,
-      "imdb_id": "tt31510819",
-      "tmdb_id": 247718,
+      "year": 2026,
+      "imdb_id": "tt36849871",
+      "tmdb_id": 290856,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "Tracker",
+      "season": null,
+      "year": 2024,
+      "imdb_id": "tt13875494",
+      "tmdb_id": 211288,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Ghosts",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt11379026",
+      "tmdb_id": 126027,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Frasier",
+      "season": null,
+      "year": 1993,
+      "imdb_id": "tt0106004",
+      "tmdb_id": 3452,
       "id_match": "exact"
      }
     ]
@@ -1253,8 +1255,8 @@
    "movies": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     "2026-12-10",
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
@@ -1278,11 +1280,11 @@
      },
      {
       "rank": 3,
-      "title": "Heal with The Princess of Wales",
+      "title": "Friday After Next",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt51875522",
-      "tmdb_id": 1841488,
+      "year": 2002,
+      "imdb_id": "tt0293815",
+      "tmdb_id": 10426,
       "id_match": "exact"
      },
      {
@@ -1296,15 +1298,6 @@
      },
      {
       "rank": 5,
-      "title": "The Hunger Games: Mockingjay - Part 1",
-      "season": null,
-      "year": 2014,
-      "imdb_id": "tt1951265",
-      "tmdb_id": 131631,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
       "title": "The Hunger Games",
       "season": null,
       "year": 2012,
@@ -1313,16 +1306,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
-      "title": "Friday After Next",
-      "season": null,
-      "year": 2002,
-      "imdb_id": "tt0293815",
-      "tmdb_id": 10426,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
+      "rank": 6,
       "title": "Minions & Monsters",
       "season": null,
       "year": 2026,
@@ -1331,21 +1315,39 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
-      "title": "The Hunger Games: Mockingjay - Part 2",
+      "rank": 7,
+      "title": "The Hunger Games: Mockingjay - Part 1",
       "season": null,
-      "year": 2015,
-      "imdb_id": "tt1951266",
-      "tmdb_id": 131634,
+      "year": 2014,
+      "imdb_id": "tt1951265",
+      "tmdb_id": 131631,
       "id_match": "exact"
      },
      {
-      "rank": 10,
+      "rank": 8,
+      "title": "Friday",
+      "season": null,
+      "year": 1995,
+      "imdb_id": "tt0113118",
+      "tmdb_id": 10634,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
       "title": "Sing",
       "season": null,
       "year": 2016,
       "imdb_id": "tt3470600",
       "tmdb_id": 335797,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "The Hunger Games: Mockingjay - Part 2",
+      "season": null,
+      "year": 2015,
+      "imdb_id": "tt1951266",
+      "tmdb_id": 131634,
       "id_match": "exact"
      }
     ]
@@ -1353,18 +1355,18 @@
    "series": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-09",
-     "2026-12-09"
+     "2026-12-10",
+     "2026-12-10"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Below Deck",
+      "title": "The Real Housewives of New York City",
       "season": null,
-      "year": 2013,
-      "imdb_id": "tt2342499",
-      "tmdb_id": 50042,
+      "year": 2008,
+      "imdb_id": "tt1191056",
+      "tmdb_id": 14808,
       "id_match": "exact"
      },
      {
@@ -1378,11 +1380,11 @@
      },
      {
       "rank": 3,
-      "title": "St. Denis Medical",
+      "title": "Below Deck",
       "season": null,
-      "year": 2024,
-      "imdb_id": "tt21433690",
-      "tmdb_id": 251941,
+      "year": 2013,
+      "imdb_id": "tt2342499",
+      "tmdb_id": 50042,
       "id_match": "exact"
      },
      {
@@ -1396,11 +1398,11 @@
      },
      {
       "rank": 5,
-      "title": "The Voice",
+      "title": "St. Denis Medical",
       "season": null,
-      "year": 2011,
-      "imdb_id": "tt1839337",
-      "tmdb_id": 37678,
+      "year": 2024,
+      "imdb_id": "tt21433690",
+      "tmdb_id": 251941,
       "id_match": "exact"
      },
      {
@@ -1414,6 +1416,24 @@
      },
      {
       "rank": 7,
+      "title": "Alan Jackson: The Last Show",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 8,
+      "title": "The Voice",
+      "season": null,
+      "year": 2011,
+      "imdb_id": "tt1839337",
+      "tmdb_id": 37678,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
       "title": "The Real Housewives of Potomac",
       "season": null,
       "year": 2016,
@@ -1422,30 +1442,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "The Fall and Rise of Reggie Dinkins",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt36153709",
-      "tmdb_id": 291334,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
+      "rank": 10,
       "title": "The Good Daughter",
       "season": null,
       "year": 2026,
       "imdb_id": "tt31842126",
       "tmdb_id": 249565,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
-      "title": "The Real Housewives of London",
-      "season": null,
-      "year": 2025,
-      "imdb_id": "tt34333196",
-      "tmdb_id": 275387,
       "id_match": "exact"
      }
     ]
@@ -1458,10 +1460,10 @@
    "movies": {
     "source_url": "https://streamscope.app/apple-tv-plus",
     "period": [
-     "2026-12-08",
-     "2026-12-08"
+     "2026-12-10",
+     "2026-12-10"
     ],
-    "stale": true,
+    "stale": false,
     "items": [
      {
       "rank": 1,
@@ -1474,20 +1476,20 @@
      },
      {
       "rank": 2,
-      "title": "Way of the Warrior Kid",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt32213169",
-      "tmdb_id": 1280115,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "Snoopy Presents: 12 Days of Snoopy",
       "season": null,
       "year": 2026,
       "imdb_id": "tt47791876",
       "tmdb_id": 1780407,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
+      "title": "Way of the Warrior Kid",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt32213169",
+      "tmdb_id": 1280115,
       "id_match": "exact"
      },
      {
@@ -1519,20 +1521,20 @@
      },
      {
       "rank": 7,
-      "title": "Austin Powers: International Man of Mystery",
-      "season": null,
-      "year": 1997,
-      "imdb_id": "tt0118655",
-      "tmdb_id": 816,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
       "title": "Mayday",
       "season": null,
       "year": 2026,
       "imdb_id": "tt28014327",
       "tmdb_id": 1137844,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "Austin Powers: International Man of Mystery",
+      "season": null,
+      "year": 1997,
+      "imdb_id": "tt0118655",
+      "tmdb_id": 816,
       "id_match": "exact"
      },
      {
@@ -1553,16 +1555,15 @@
       "tmdb_id": 11665,
       "id_match": "exact"
      }
-    ],
-    "error": "no movies; no series"
+    ]
    },
    "series": {
     "source_url": "https://streamscope.app/apple-tv-plus",
     "period": [
-     "2026-12-08",
-     "2026-12-08"
+     "2026-12-10",
+     "2026-12-10"
     ],
-    "stale": true,
+    "stale": false,
     "items": [
      {
       "rank": 1,
@@ -1575,15 +1576,6 @@
      },
      {
       "rank": 2,
-      "title": "Nocturne",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt26598805",
-      "tmdb_id": 292741,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "Stick",
       "season": null,
       "year": 2025,
@@ -1592,21 +1584,30 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
-      "title": "12 12 12",
+      "rank": 3,
+      "title": "Nocturne",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt32375763",
-      "tmdb_id": 254630,
+      "imdb_id": "tt26598805",
+      "tmdb_id": 292741,
       "id_match": "exact"
      },
      {
-      "rank": 5,
+      "rank": 4,
       "title": "Ted Lasso",
       "season": null,
       "year": 2020,
       "imdb_id": "tt10986410",
       "tmdb_id": 97546,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
+      "title": "12 12 12",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt32375763",
+      "tmdb_id": 254630,
       "id_match": "exact"
      },
      {
@@ -1629,6 +1630,15 @@
      },
      {
       "rank": 8,
+      "title": "Presumed Innocent",
+      "season": null,
+      "year": 2024,
+      "imdb_id": "tt17677860",
+      "tmdb_id": 156933,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
       "title": "Widow's Bay",
       "season": null,
       "year": 2026,
@@ -1637,25 +1647,15 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "title": "Shrinking",
       "season": null,
       "year": 2023,
       "imdb_id": "tt15677150",
       "tmdb_id": 136311,
       "id_match": "exact"
-     },
-     {
-      "rank": 10,
-      "title": "Dark Matter",
-      "season": null,
-      "year": 2024,
-      "imdb_id": "tt19231492",
-      "tmdb_id": 196322,
-      "id_match": "ambiguous"
      }
-    ],
-    "error": "no movies; no series"
+    ]
    }
   }
  }
