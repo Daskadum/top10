@@ -83,6 +83,12 @@
   "tmdb_id": 1118031,
   "year": 2024
  },
+ "movie|arthur christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt1430607",
+  "tmdb_id": 51052,
+  "year": 2011
+ },
  "movie|assassins creed": {
   "id_match": "exact",
   "imdb_id": "tt2094766",
@@ -285,6 +291,12 @@
   "id_match": "exact",
   "imdb_id": "tt27165187",
   "tmdb_id": 1101383,
+  "year": 2026
+ },
+ "movie|eternal sunshine diaries the making of the tour": {
+  "id_match": "exact",
+  "imdb_id": "tt52316149",
+  "tmdb_id": 1842604,
   "year": 2026
  },
  "movie|f1": {
@@ -545,6 +557,12 @@
   "tmdb_id": 353486,
   "year": 2017
  },
+ "movie|just play dead": {
+  "id_match": "exact",
+  "imdb_id": "tt36948232",
+  "tmdb_id": 1480574,
+  "year": 2026
+ },
  "movie|kidnapped in her own home the martha carelli story": {
   "id_match": "exact",
   "imdb_id": "tt39182249",
@@ -801,6 +819,18 @@
   "id_match": "exact",
   "imdb_id": "tt50880016",
   "tmdb_id": 1807995,
+  "year": 2026
+ },
+ "movie|practical magic": {
+  "id_match": "exact",
+  "imdb_id": "tt0120791",
+  "tmdb_id": 6435,
+  "year": 1998
+ },
+ "movie|practical magic 2": {
+  "id_match": "exact",
+  "imdb_id": "tt32588798",
+  "tmdb_id": 1302904,
   "year": 2026
  },
  "movie|prisoners": {
@@ -1342,6 +1372,12 @@
   "imdb_id": "tt13158394",
   "tmdb_id": 258124,
   "year": 2019
+ },
+ "tv|dateline": {
+  "id_match": "exact",
+  "imdb_id": "tt0103396",
+  "tmdb_id": 78,
+  "year": 1992
  },
  "tv|deadly women 20": {
   "id_match": "exact",
