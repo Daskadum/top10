@@ -299,6 +299,12 @@
   "tmdb_id": 1842604,
   "year": 2026
  },
+ "movie|eternal sunshine tour": {
+  "id_match": "exact",
+  "imdb_id": "tt42694116",
+  "tmdb_id": 1841136,
+  "year": 2026
+ },
  "movie|f1": {
   "id_match": "exact",
   "imdb_id": "tt16311594",
@@ -460,6 +466,12 @@
   "imdb_id": "tt0119303",
   "tmdb_id": 9714,
   "year": 1997
+ },
+ "movie|home alone 4": {
+  "id_match": "exact",
+  "imdb_id": "tt0329200",
+  "tmdb_id": 12536,
+  "year": 2002
  },
  "movie|housemaid": {
   "id_match": "exact",
@@ -1084,6 +1096,12 @@
   "imdb_id": "tt29550683",
   "tmdb_id": 1193501,
   "year": 2026
+ },
+ "movie|white christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt0047673",
+  "tmdb_id": 13368,
+  "year": 1954
  },
  "movie|why him": {
   "id_match": "exact",
