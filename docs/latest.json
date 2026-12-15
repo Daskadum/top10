@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:31:53-05:00",
+ "generated_at": "2026-12-15T01:46:06-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -226,7 +226,7 @@
      "2026-11-30",
      "2026-12-06"
     ],
-    "stale": false,
+    "stale": true,
     "items": [
      {
       "rank": 1,
@@ -320,7 +320,8 @@
       "tmdb_id": 687163,
       "id_match": "exact"
      }
-    ]
+    ],
+    "error": "old data (ends 2025-12-06)"
    },
    "series": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
@@ -328,7 +329,7 @@
      "2026-11-30",
      "2026-12-06"
     ],
-    "stale": false,
+    "stale": true,
     "items": [
      {
       "rank": 1,
@@ -423,7 +424,8 @@
       "tmdb_id": 273207,
       "id_match": "exact"
      }
-    ]
+    ],
+    "error": "old data (ends 2025-12-06)"
    }
   },
   "hulu": {
@@ -433,8 +435,8 @@
    "movies": {
     "source_url": "https://www.hulu.com/hub/movies/collections/10022",
     "period": [
-     "2026-12-14",
-     "2026-12-14"
+     "2026-12-15",
+     "2026-12-15"
     ],
     "stale": false,
     "items": [
@@ -503,29 +505,29 @@
      },
      {
       "rank": 8,
-      "title": "The Hunger Games: Catching Fire",
-      "season": null,
-      "year": 2013,
-      "imdb_id": "tt1951264",
-      "tmdb_id": 101299,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "The Hunger Games",
-      "season": null,
-      "year": 2012,
-      "imdb_id": "tt1392170",
-      "tmdb_id": 70160,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
       "title": "Four Christmases",
       "season": null,
       "year": 2008,
       "imdb_id": "tt0369436",
       "tmdb_id": 12193,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "The Santa Clause 2",
+      "season": null,
+      "year": 2002,
+      "imdb_id": "tt0304669",
+      "tmdb_id": 9021,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "The 12 Dates of Christmas",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39219651",
+      "tmdb_id": 1600653,
       "id_match": "exact"
      }
     ]
@@ -533,8 +535,8 @@
    "series": {
     "source_url": "https://www.hulu.com/hub/tv/collections/9979",
     "period": [
-     "2026-12-14",
-     "2026-12-14"
+     "2026-12-15",
+     "2026-12-15"
     ],
     "stale": false,
     "items": [
@@ -549,24 +551,6 @@
      },
      {
       "rank": 2,
-      "title": "Crime in Progress",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39219780",
-      "tmdb_id": 308762,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
-      "title": "Only Murders in the Building",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt11691774",
-      "tmdb_id": 107113,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
       "title": "Love Island: Australia",
       "season": null,
       "year": 2018,
@@ -575,16 +559,25 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "The Kardashians",
+      "rank": 3,
+      "title": "Crime in Progress",
       "season": null,
-      "year": 2022,
-      "imdb_id": "tt15791630",
-      "tmdb_id": 154521,
+      "year": 2026,
+      "imdb_id": "tt39219780",
+      "tmdb_id": 308762,
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 4,
+      "title": "Only Murders in the Building",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt11691774",
+      "tmdb_id": 107113,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
       "title": "Overkill: What Happened to Todd Stermer?",
       "season": null,
       "year": 2026,
@@ -593,16 +586,16 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
-      "title": "Hell's Kitchen",
+      "rank": 6,
+      "title": "The Kardashians",
       "season": null,
-      "year": 2005,
-      "imdb_id": "tt0437005",
-      "tmdb_id": 2370,
+      "year": 2022,
+      "imdb_id": "tt15791630",
+      "tmdb_id": 154521,
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 7,
       "title": "Abbott Elementary",
       "season": null,
       "year": 2021,
@@ -611,7 +604,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 8,
       "title": "Best Medicine",
       "season": null,
       "year": 2026,
@@ -620,13 +613,22 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
-      "title": "General Hospital",
+      "rank": 9,
+      "title": "Hell's Kitchen",
       "season": null,
-      "year": 1963,
-      "imdb_id": "tt0056758",
-      "tmdb_id": 987,
+      "year": 2005,
+      "imdb_id": "tt0437005",
+      "tmdb_id": 2370,
       "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Family Guy The Peter Clause",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
      }
     ]
    }
@@ -1048,7 +1050,7 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-14",
      "2026-12-14"
     ],
     "stale": false,
@@ -1148,7 +1150,7 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-14",
      "2026-12-14"
     ],
     "stale": false,
