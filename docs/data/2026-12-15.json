@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:21:30-05:00",
+ "generated_at": "2026-12-15T10:26:51-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -1048,7 +1048,7 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     "2026-12-15",
+     null,
      "2026-12-15"
     ],
     "stale": false,
@@ -1139,7 +1139,7 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     "2026-12-15",
+     null,
      "2026-12-15"
     ],
     "stale": false,
@@ -1244,7 +1244,7 @@
    "movies": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-15",
+     null,
      "2026-12-15"
     ],
     "stale": false,
@@ -1335,7 +1335,7 @@
    "series": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-15",
+     null,
      "2026-12-15"
     ],
     "stale": false,
