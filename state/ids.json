@@ -107,6 +107,12 @@
   "tmdb_id": 299534,
   "year": 2019
  },
+ "movie|bad day": {
+  "id_match": "exact",
+  "imdb_id": "tt37593192",
+  "tmdb_id": 1515392,
+  "year": 2026
+ },
  "movie|bad santa": {
   "id_match": "exact",
   "imdb_id": "tt0307987",
@@ -341,6 +347,12 @@
   "tmdb_id": 442249,
   "year": 2018
  },
+ "movie|flight": {
+  "id_match": "exact",
+  "imdb_id": "tt1907668",
+  "tmdb_id": 87502,
+  "year": 2012
+ },
  "movie|four christmases": {
   "id_match": "exact",
   "imdb_id": "tt0369436",
@@ -400,6 +412,12 @@
   "imdb_id": "tt0425061",
   "tmdb_id": 11665,
   "year": 2008
+ },
+ "movie|gifted": {
+  "id_match": "exact",
+  "imdb_id": "tt4481414",
+  "tmdb_id": 400928,
+  "year": 2017
  },
  "movie|gospel of christmas": {
   "id_match": "exact",
@@ -562,6 +580,12 @@
   "imdb_id": "tt46076014",
   "tmdb_id": 1773727,
   "year": 2026
+ },
+ "movie|john wick": {
+  "id_match": "exact",
+  "imdb_id": "tt2911666",
+  "tmdb_id": 245891,
+  "year": 2014
  },
  "movie|jumanji welcome to the jungle": {
   "id_match": "exact",
@@ -767,6 +791,12 @@
   "tmdb_id": 290250,
   "year": 2016
  },
+ "movie|nobody": {
+  "id_match": "exact",
+  "imdb_id": "tt7888964",
+  "tmdb_id": 615457,
+  "year": 2021
+ },
  "movie|obsession": {
   "id_match": "exact",
   "imdb_id": "tt37287335",
@@ -808,6 +838,12 @@
   "imdb_id": "tt29356163",
   "tmdb_id": 1185806,
   "year": 2026
+ },
+ "movie|peanuts movie": {
+  "id_match": "exact",
+  "imdb_id": "tt2452042",
+  "tmdb_id": 227973,
+  "year": 2015
  },
  "movie|perfect liars": {
   "id_match": "exact",
@@ -958,6 +994,12 @@
   "imdb_id": "tt1020072",
   "tmdb_id": 273895,
   "year": 2014
+ },
+ "movie|shrek": {
+  "id_match": "exact",
+  "imdb_id": "tt0126029",
+  "tmdb_id": 808,
+  "year": 2001
  },
  "movie|sing": {
   "id_match": "exact",
@@ -1186,6 +1228,12 @@
   "imdb_id": "tt50289581",
   "tmdb_id": 343245,
   "year": 2026
+ },
+ "tv|animal control": {
+  "id_match": "exact",
+  "imdb_id": "tt21376524",
+  "tmdb_id": 214162,
+  "year": 2023
  },
  "tv|awkwafina the unlikely cook": {
   "id_match": "exact",
@@ -1481,6 +1529,12 @@
   "tmdb_id": 124364,
   "year": 2022
  },
+ "tv|gabbys dollhouse makers and bakers holiday": {
+  "id_match": "exact",
+  "imdb_id": "tt43610460",
+  "tmdb_id": 336605,
+  "year": 2026
+ },
  "tv|game of thrones": {
   "id_match": "exact",
   "imdb_id": "tt0944947",
@@ -1702,6 +1756,12 @@
   "imdb_id": "tt31510819",
   "tmdb_id": 247718,
   "year": 2025
+ },
+ "tv|murder of jonbenét ramsey": {
+  "id_match": "exact",
+  "imdb_id": "tt31614143",
+  "tmdb_id": 270596,
+  "year": 2026
  },
  "tv|my big fat fabulous life": {
   "id_match": "exact",
@@ -1930,6 +1990,12 @@
   "imdb_id": "tt42006761",
   "tmdb_id": 320507,
   "year": 2026
+ },
+ "tv|selling sunset": {
+  "id_match": "exact",
+  "imdb_id": "tt9817298",
+  "tmdb_id": 87826,
+  "year": 2019
  },
  "tv|sheriff country": {
   "id_match": "exact",
