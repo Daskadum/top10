@@ -773,6 +773,12 @@
   "tmdb_id": 1458300,
   "year": 2026
  },
+ "movie|mr peabody and sherman": {
+  "id_match": "exact",
+  "imdb_id": "tt0864835",
+  "tmdb_id": 82703,
+  "year": 2014
+ },
  "movie|my brothers killer": {
   "id_match": "exact",
   "imdb_id": "tt39368485",
