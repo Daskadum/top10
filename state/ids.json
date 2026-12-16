@@ -137,6 +137,12 @@
   "tmdb_id": 1560520,
   "year": 2026
  },
+ "movie|beast": {
+  "id_match": "exact",
+  "imdb_id": "tt29256561",
+  "tmdb_id": 1185344,
+  "year": 2026
+ },
  "movie|being heumann": {
   "id_match": "exact",
   "imdb_id": "tt15095848",
@@ -322,6 +328,12 @@
   "imdb_id": "tt2404311",
   "tmdb_id": 112205,
   "year": 2013
+ },
+ "movie|fantastic 4 first steps": {
+  "id_match": "exact",
+  "imdb_id": "tt10676052",
+  "tmdb_id": 617126,
+  "year": 2025
  },
  "movie|final destination bloodlines": {
   "id_match": "exact",
@@ -791,6 +803,12 @@
   "tmdb_id": 5825,
   "year": 1989
  },
+ "movie|nayyi navelli": {
+  "id_match": "exact",
+  "imdb_id": "tt40855841",
+  "tmdb_id": 1654581,
+  "year": 2026
+ },
  "movie|nice guys": {
   "id_match": "exact",
   "imdb_id": "tt3799694",
@@ -1101,6 +1119,12 @@
   "id_match": "exact",
   "imdb_id": "tt29355505",
   "tmdb_id": 1084244,
+  "year": 2026
+ },
+ "movie|true to the game quadirs redemption": {
+  "id_match": "exact",
+  "imdb_id": "tt50289081",
+  "tmdb_id": 1812061,
   "year": 2026
  },
  "movie|tuner": {

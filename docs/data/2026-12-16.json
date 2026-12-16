@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:31:14-05:00",
+ "generated_at": "2026-12-16T14:35:20-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -223,8 +223,8 @@
    "movies": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
     "period": [
-     "2026-11-30",
-     "2026-12-06"
+     "2026-12-07",
+     "2026-12-13"
     ],
     "stale": false,
     "items": [
@@ -257,22 +257,23 @@
      },
      {
       "rank": 4,
-      "title": "The Mongoose",
+      "title": "Nayyi Navelli",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt13611778",
-      "tmdb_id": 1294189,
-      "id_match": "exact"
+      "imdb_id": "tt40855841",
+      "tmdb_id": 1654581,
+      "id_match": "exact",
+      "raw_title": "Nayyi Navelli (International Original – India)"
      },
      {
       "rank": 5,
-      "title": "Perfect Liars",
+      "title": "The Beast",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt18351090",
-      "tmdb_id": 1568060,
+      "imdb_id": "tt29256561",
+      "tmdb_id": 1185344,
       "id_match": "exact",
-      "raw_title": "Perfect Liars / Perfectos Mentirosos (International Original – Spain)"
+      "raw_title": "The Beast (International Original – UK)"
      },
      {
       "rank": 6,
@@ -285,39 +286,39 @@
      },
      {
       "rank": 7,
-      "title": "Madden",
+      "title": "The Mongoose",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt24818230",
-      "tmdb_id": 1131943,
+      "imdb_id": "tt13611778",
+      "tmdb_id": 1294189,
       "id_match": "exact"
      },
      {
       "rank": 8,
-      "title": "The Love Hypothesis",
+      "title": "Perfect Liars",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt22526100",
-      "tmdb_id": 1032863,
-      "id_match": "exact"
+      "imdb_id": "tt18351090",
+      "tmdb_id": 1568060,
+      "id_match": "exact",
+      "raw_title": "Perfect Liars / Perfectos Mentirosos (International Original – Spain)"
      },
      {
       "rank": 9,
-      "title": "Drive - The Pretenders",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt37180686",
-      "tmdb_id": 1596275,
-      "id_match": "exact",
-      "raw_title": "Drive - The Pretenders (International Original – Germany)"
-     },
-     {
-      "rank": 10,
       "title": "Project Hail Mary",
       "season": null,
       "year": 2026,
       "imdb_id": "tt12042730",
       "tmdb_id": 687163,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "The Love Hypothesis",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt22526100",
+      "tmdb_id": 1032863,
       "id_match": "exact"
      }
     ]
@@ -325,13 +326,23 @@
    "series": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
     "period": [
-     "2026-11-30",
-     "2026-12-06"
+     "2026-12-07",
+     "2026-12-13"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
+      "title": "Maxton Hall—The World Between Us",
+      "season": null,
+      "year": 2024,
+      "imdb_id": "tt27792190",
+      "tmdb_id": 250670,
+      "id_match": "fuzzy",
+      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns (International Original – Germany)"
+     },
+     {
+      "rank": 2,
       "title": "The Lord of the Rings: The Rings of Power",
       "season": null,
       "year": 2022,
@@ -340,7 +351,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "title": "Blade Runner 2099",
       "season": null,
       "year": 2026,
@@ -349,7 +360,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "title": "Panchayat",
       "season": null,
       "year": 2020,
@@ -359,7 +370,7 @@
       "raw_title": "Panchayat (International Original – India)"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "title": "The Chosen",
       "season": null,
       "year": 2019,
@@ -368,7 +379,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
+      "rank": 6,
       "title": "Reacher",
       "season": null,
       "year": 2022,
@@ -377,7 +388,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "title": "Campus Drivers",
       "season": null,
       "year": 2026,
@@ -387,7 +398,7 @@
       "raw_title": "Campus Drivers (International Original – France)"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "The Terminal List",
       "season": null,
       "year": 2022,
@@ -396,7 +407,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "title": "Off Campus",
       "season": null,
       "year": 2026,
@@ -405,7 +416,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "title": "Nine to Six",
       "season": null,
       "year": 2026,
@@ -413,15 +424,6 @@
       "tmdb_id": 310209,
       "id_match": "exact",
       "raw_title": "Nine to Six (International Original – South Korea)"
-     },
-     {
-      "rank": 10,
-      "title": "Neagley",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt33539520",
-      "tmdb_id": 273207,
-      "id_match": "exact"
      }
     ]
    }
@@ -449,20 +451,20 @@
      },
      {
       "rank": 2,
-      "title": "Just Play Dead",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt36948232",
-      "tmdb_id": 1480574,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "The Holiday",
       "season": null,
       "year": 2006,
       "imdb_id": "tt0457939",
       "tmdb_id": 1581,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
+      "title": "Just Play Dead",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt36948232",
+      "tmdb_id": 1480574,
       "id_match": "exact"
      },
      {
@@ -476,20 +478,20 @@
      },
      {
       "rank": 5,
-      "title": "The Dog Stars",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt21285562",
-      "tmdb_id": 1384216,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
       "title": "The Polar Express",
       "season": null,
       "year": 2004,
       "imdb_id": "tt0338348",
       "tmdb_id": 5255,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "The Dog Stars",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt21285562",
+      "tmdb_id": 1384216,
       "id_match": "exact"
      },
      {
@@ -503,20 +505,20 @@
      },
      {
       "rank": 8,
-      "title": "Four Christmases",
-      "season": null,
-      "year": 2008,
-      "imdb_id": "tt0369436",
-      "tmdb_id": 12193,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
       "title": "The Santa Clause 2",
       "season": null,
       "year": 2002,
       "imdb_id": "tt0304669",
       "tmdb_id": 9021,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Four Christmases",
+      "season": null,
+      "year": 2008,
+      "imdb_id": "tt0369436",
+      "tmdb_id": 12193,
       "id_match": "exact"
      },
      {
@@ -638,10 +640,10 @@
    "movies": {
     "source_url": "https://streamscope.app/disney-plus",
     "period": [
-     "2026-12-15",
-     "2026-12-15"
+     "2026-12-16",
+     "2026-12-16"
     ],
-    "stale": true,
+    "stale": false,
     "items": [
      {
       "rank": 1,
@@ -690,15 +692,6 @@
      },
      {
       "rank": 6,
-      "title": "The Santa Clause 2",
-      "season": null,
-      "year": 2002,
-      "imdb_id": "tt0304669",
-      "tmdb_id": 9021,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "Avengers: Endgame",
       "season": null,
       "year": 2019,
@@ -707,12 +700,21 @@
       "id_match": "exact"
      },
      {
+      "rank": 7,
+      "title": "The Fantastic 4: First Steps",
+      "season": null,
+      "year": 2025,
+      "imdb_id": "tt10676052",
+      "tmdb_id": 617126,
+      "id_match": "exact"
+     },
+     {
       "rank": 8,
-      "title": "Home Alone 4",
+      "title": "The Santa Clause 2",
       "season": null,
       "year": 2002,
-      "imdb_id": "tt0329200",
-      "tmdb_id": 12536,
+      "imdb_id": "tt0304669",
+      "tmdb_id": 9021,
       "id_match": "exact"
      },
      {
@@ -726,23 +728,22 @@
      },
      {
       "rank": 10,
-      "title": "The Santa Clause 3: The Escape Clause",
+      "title": "Home Alone 4",
       "season": null,
-      "year": 2006,
-      "imdb_id": "tt0452681",
-      "tmdb_id": 13767,
+      "year": 2002,
+      "imdb_id": "tt0329200",
+      "tmdb_id": 12536,
       "id_match": "exact"
      }
-    ],
-    "error": "no series"
+    ]
    },
    "series": {
     "source_url": "https://streamscope.app/disney-plus",
     "period": [
-     "2026-12-15",
-     "2026-12-15"
+     "2026-12-16",
+     "2026-12-16"
     ],
-    "stale": true,
+    "stale": false,
     "items": [
      {
       "rank": 1,
@@ -782,20 +783,20 @@
      },
      {
       "rank": 5,
-      "title": "Mickey's Christmas Tales",
-      "season": null,
-      "year": 2023,
-      "imdb_id": "tt29768327",
-      "tmdb_id": 234560,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
       "title": "Only Murders in the Building",
       "season": null,
       "year": 2021,
       "imdb_id": "tt11691774",
       "tmdb_id": 107113,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "Mickey's Christmas Tales",
+      "season": null,
+      "year": 2023,
+      "imdb_id": "tt29768327",
+      "tmdb_id": 234560,
       "id_match": "exact"
      },
      {
@@ -809,20 +810,20 @@
      },
      {
       "rank": 8,
-      "title": "Crime in Progress",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39219780",
-      "tmdb_id": 308762,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
       "title": "Bluey Compilations",
       "season": null,
       "year": 2026,
       "imdb_id": null,
       "tmdb_id": 328337,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Crime in Progress",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39219780",
+      "tmdb_id": 308762,
       "id_match": "exact"
      },
      {
@@ -834,8 +835,7 @@
       "tmdb_id": null,
       "id_match": "none"
      }
-    ],
-    "error": "no series"
+    ]
    }
   },
   "hbo_max": {
@@ -1057,11 +1057,11 @@
     "items": [
      {
       "rank": 1,
-      "title": "Home Alone 2: Lost in New York",
+      "title": "True to the Game: Quadir's Redemption",
       "season": null,
-      "year": 1992,
-      "imdb_id": "tt0104431",
-      "tmdb_id": 772,
+      "year": 2026,
+      "imdb_id": "tt50289081",
+      "tmdb_id": 1812061,
       "id_match": "exact"
      },
      {
