@@ -1109,6 +1109,12 @@
   "tmdb_id": 1071215,
   "year": 2023
  },
+ "movie|thunderbolts": {
+  "id_match": "exact",
+  "imdb_id": "tt20969586",
+  "tmdb_id": 986056,
+  "year": 2025
+ },
  "movie|tony": {
   "id_match": "exact",
   "imdb_id": "tt33095251",
