@@ -1355,6 +1355,12 @@
   "tmdb_id": 291507,
   "year": 2026
  },
+ "tv|bookie": {
+  "id_match": "exact",
+  "imdb_id": "tt22485826",
+  "tmdb_id": 221486,
+  "year": 2023
+ },
  "tv|boston blue": {
   "id_match": "exact",
   "imdb_id": "tt35826715",
