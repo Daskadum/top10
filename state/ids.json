@@ -209,6 +209,12 @@
   "tmdb_id": 14836,
   "year": 2009
  },
+ "movie|coyote vs acme": {
+  "id_match": "exact",
+  "imdb_id": "tt1756855",
+  "tmdb_id": 1204680,
+  "year": 2026
+ },
  "movie|darius rucker they called me hootie": {
   "id_match": "exact",
   "imdb_id": "tt51201053",
