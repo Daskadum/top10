@@ -461,6 +461,12 @@
   "tmdb_id": 1551025,
   "year": 2026
  },
+ "movie|hannah waddingham home for christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt27558577",
+  "tmdb_id": 1192548,
+  "year": 2023
+ },
  "movie|heal with the princess of wales": {
   "id_match": "exact",
   "imdb_id": "tt51875522",
@@ -550,6 +556,12 @@
   "imdb_id": "tt10545296",
   "tmdb_id": 695721,
   "year": 2023
+ },
+ "movie|i love boosters": {
+  "id_match": "exact",
+  "imdb_id": "tt30827810",
+  "tmdb_id": 1227877,
+  "year": 2026
  },
  "movie|i want your sex": {
   "id_match": "exact",
@@ -1030,6 +1042,24 @@
   "imdb_id": "tt0126029",
   "tmdb_id": 808,
   "year": 2001
+ },
+ "movie|shrek 2": {
+  "id_match": "exact",
+  "imdb_id": "tt0298148",
+  "tmdb_id": 809,
+  "year": 2004
+ },
+ "movie|shrek forever after": {
+  "id_match": "exact",
+  "imdb_id": "tt0892791",
+  "tmdb_id": 10192,
+  "year": 2010
+ },
+ "movie|shrek the third": {
+  "id_match": "exact",
+  "imdb_id": "tt0413267",
+  "tmdb_id": 810,
+  "year": 2007
  },
  "movie|sing": {
   "id_match": "exact",
