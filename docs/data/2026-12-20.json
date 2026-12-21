@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:17:25-05:00",
+ "generated_at": "2026-12-20T19:24:27-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -487,15 +487,6 @@
      },
      {
       "rank": 6,
-      "title": "I Love Boosters",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt30827810",
-      "tmdb_id": 1227877,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "A Christmas Story",
       "season": null,
       "year": 1983,
@@ -504,12 +495,21 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 7,
       "title": "Four Christmases",
       "season": null,
       "year": 2008,
       "imdb_id": "tt0369436",
       "tmdb_id": 12193,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "I Love Boosters",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt30827810",
+      "tmdb_id": 1227877,
       "id_match": "exact"
      },
      {
@@ -523,11 +523,11 @@
      },
      {
       "rank": 10,
-      "title": "The Dog Stars",
+      "title": "Jingle All The Way",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt21285562",
-      "tmdb_id": 1384216,
+      "year": 1996,
+      "imdb_id": "tt0116705",
+      "tmdb_id": 9279,
       "id_match": "exact"
      }
     ]
@@ -542,42 +542,6 @@
     "items": [
      {
       "rank": 1,
-      "title": "General Hospital",
-      "season": null,
-      "year": 1963,
-      "imdb_id": "tt0056758",
-      "tmdb_id": 987,
-      "id_match": "exact"
-     },
-     {
-      "rank": 2,
-      "title": "The Circle",
-      "season": null,
-      "year": 2020,
-      "imdb_id": "tt9581768",
-      "tmdb_id": 97083,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
-      "title": "Next Level Baker",
-      "season": null,
-      "year": 2025,
-      "imdb_id": "tt38642046",
-      "tmdb_id": 297025,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
-      "title": "Only Murders in the Building",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt11691774",
-      "tmdb_id": 107113,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
       "title": "ABC 20/20",
       "season": null,
       "year": null,
@@ -586,7 +550,7 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 6,
+      "rank": 2,
       "title": "Love Island: Australia",
       "season": null,
       "year": 2018,
@@ -595,25 +559,43 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
-      "title": "The Floor",
+      "rank": 3,
+      "title": "Only Murders in the Building",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt11691774",
+      "tmdb_id": 107113,
+      "id_match": "exact"
+     },
+     {
+      "rank": 4,
+      "title": "The Circle",
+      "season": null,
+      "year": 2020,
+      "imdb_id": "tt9581768",
+      "tmdb_id": 97083,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
+      "title": "General Hospital",
+      "season": null,
+      "year": 1963,
+      "imdb_id": "tt0056758",
+      "tmdb_id": 987,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "Next Level Baker",
       "season": null,
       "year": 2025,
-      "imdb_id": null,
-      "tmdb_id": 289214,
-      "id_match": "ambiguous"
+      "imdb_id": "tt38642046",
+      "tmdb_id": 297025,
+      "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "iHeartRadio Jingle Ball 2026",
-      "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
-     },
-     {
-      "rank": 9,
+      "rank": 7,
       "title": "Crime in Progress",
       "season": null,
       "year": 2026,
@@ -622,12 +604,30 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
+      "rank": 8,
+      "title": "THE CHOSEN: THE THREE KINGS",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 9,
       "title": "The Kardashians",
       "season": null,
       "year": 2022,
       "imdb_id": "tt15791630",
       "tmdb_id": 154521,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Abbott Elementary",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt14218830",
+      "tmdb_id": 125935,
       "id_match": "exact"
      }
     ]
@@ -819,6 +819,15 @@
      },
      {
       "rank": 9,
+      "title": "iHeartRadio Jingle Ball 2026",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 10,
       "title": "Family Guy The Peter Clause",
       "season": null,
       "year": null,
@@ -870,11 +879,11 @@
      },
      {
       "rank": 4,
-      "title": "Batman: Knightfall Part 1: Knightfall",
+      "title": "April X",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt32333324",
-      "tmdb_id": 1560520,
+      "imdb_id": "tt30850718",
+      "tmdb_id": 1403676,
       "id_match": "exact"
      },
      {
@@ -1041,7 +1050,7 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-20",
      "2026-12-20"
     ],
     "stale": false,
@@ -1110,6 +1119,15 @@
       "id_match": "exact"
      },
      {
+      "rank": 8,
+      "title": "It's a Wonderful Life",
+      "season": null,
+      "year": 1946,
+      "imdb_id": "tt0038650",
+      "tmdb_id": 1585,
+      "id_match": "exact"
+     },
+     {
       "rank": 9,
       "title": "White Christmas",
       "season": null,
@@ -1132,7 +1150,7 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-20",
      "2026-12-20"
     ],
     "stale": false,
@@ -1237,7 +1255,7 @@
    "movies": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-20",
+     null,
      "2026-12-20"
     ],
     "stale": false,
@@ -1337,7 +1355,7 @@
    "series": {
     "source_url": "https://streamscope.app/peacock",
     "period": [
-     "2026-12-20",
+     null,
      "2026-12-20"
     ],
     "stale": false,

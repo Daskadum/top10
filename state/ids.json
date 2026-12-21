@@ -83,6 +83,12 @@
   "tmdb_id": 1118031,
   "year": 2024
  },
+ "movie|april x": {
+  "id_match": "exact",
+  "imdb_id": "tt30850718",
+  "tmdb_id": 1403676,
+  "year": 2026
+ },
  "movie|arthur christmas": {
   "id_match": "exact",
   "imdb_id": "tt1430607",
@@ -599,11 +605,23 @@
   "tmdb_id": 950028,
   "year": 2026
  },
+ "movie|its a wonderful life": {
+  "id_match": "exact",
+  "imdb_id": "tt0038650",
+  "tmdb_id": 1585,
+  "year": 1946
+ },
  "movie|its the great pumpkin charlie brown": {
   "id_match": "exact",
   "imdb_id": "tt0060550",
   "tmdb_id": 13353,
   "year": 1966
+ },
+ "movie|jingle all the way": {
+  "id_match": "exact",
+  "imdb_id": "tt0116705",
+  "tmdb_id": 9279,
+  "year": 1996
  },
  "movie|jlo show": {
   "id_match": "exact",
