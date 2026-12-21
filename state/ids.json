@@ -1259,6 +1259,12 @@
   "tmdb_id": 254630,
   "year": 2026
  },
+ "tv|2020": {
+  "id_match": "exact",
+  "imdb_id": "tt0124932",
+  "tmdb_id": 2035,
+  "year": 1978
+ },
  "tv|7 little johnstons": {
   "id_match": "exact",
   "imdb_id": "tt3746948",
