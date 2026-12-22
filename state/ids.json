@@ -449,6 +449,12 @@
   "tmdb_id": 1559980,
   "year": 2026
  },
+ "movie|greenland 2 migration": {
+  "id_match": "exact",
+  "imdb_id": "tt14850054",
+  "tmdb_id": 840464,
+  "year": 2026
+ },
  "movie|grinch": {
   "id_match": "exact",
   "imdb_id": "tt2709692",
