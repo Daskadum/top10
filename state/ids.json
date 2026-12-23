@@ -35,6 +35,12 @@
   "tmdb_id": 850,
   "year": 1983
  },
+ "movie|a christmas story christmas": {
+  "id_match": "exact",
+  "imdb_id": "tt17220704",
+  "tmdb_id": 929340,
+  "year": 2022
+ },
  "movie|a deadly affair the pamela smart story": {
   "id_match": "exact",
   "imdb_id": "tt51547873",
