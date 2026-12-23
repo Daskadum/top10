@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:55:01-05:00",
+ "generated_at": "2026-12-22T20:25:24-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -8,8 +8,8 @@
    "movies": {
     "source_url": "https://www.netflix.com/tudum/top10/",
     "period": [
-     "2026-12-07",
-     "2026-12-13"
+     "2026-12-14",
+     "2026-12-20"
     ],
     "stale": false,
     "items": [
@@ -24,6 +24,15 @@
      },
      {
       "rank": 2,
+      "title": "Give Me Some Sugah",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt38884617",
+      "tmdb_id": 1559982,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
       "title": "Dr. Seuss' The Grinch",
       "season": null,
       "year": 2020,
@@ -32,7 +41,34 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 3,
+      "rank": 4,
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt51547873",
+      "tmdb_id": 1831555,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
+      "title": "Ray Gunn",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt18270542",
+      "tmdb_id": 940009,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "Another Disaster Holiday",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt45862036",
+      "tmdb_id": 1780021,
+      "id_match": "exact"
+     },
+     {
+      "rank": 7,
       "title": "In a Holidaze",
       "season": null,
       "year": 2026,
@@ -41,7 +77,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
+      "rank": 8,
       "title": "Steps",
       "season": null,
       "year": 2026,
@@ -50,16 +86,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "Nobody",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt7888964",
-      "tmdb_id": 615457,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
+      "rank": 9,
       "title": "Gifted",
       "season": null,
       "year": 2017,
@@ -68,39 +95,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 10,
       "title": "Guarding Stars",
       "season": null,
       "year": 2026,
       "imdb_id": "tt6611324",
       "tmdb_id": 1551025,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
-      "title": "Shrek",
-      "season": null,
-      "year": 2001,
-      "imdb_id": "tt0126029",
-      "tmdb_id": 808,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "The Peanuts Movie",
-      "season": null,
-      "year": 2015,
-      "imdb_id": "tt2452042",
-      "tmdb_id": 227973,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
-      "title": "The Super Mario Galaxy Movie",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt28650488",
-      "tmdb_id": 1226863,
       "id_match": "exact"
      }
     ]
@@ -108,33 +108,13 @@
    "series": {
     "source_url": "https://www.netflix.com/tudum/top10/tv",
     "period": [
-     "2026-12-07",
-     "2026-12-13"
+     "2026-12-14",
+     "2026-12-20"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Trinity",
-      "season": 1,
-      "year": 2026,
-      "imdb_id": "tt37433759",
-      "tmdb_id": 294607,
-      "id_match": "exact",
-      "raw_title": "Trinity: Season 1"
-     },
-     {
-      "rank": 2,
-      "title": "Pride and Prejudice",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt36475261",
-      "tmdb_id": 288672,
-      "id_match": "ambiguous",
-      "raw_title": "Pride and Prejudice: Limited Series"
-     },
-     {
-      "rank": 3,
       "title": "The Murder of JonBenét Ramsey",
       "season": null,
       "year": 2026,
@@ -144,7 +124,47 @@
       "raw_title": "The Murder of JonBenét Ramsey: Limited Series"
      },
      {
+      "rank": 2,
+      "title": "Trinity",
+      "season": 1,
+      "year": 2026,
+      "imdb_id": "tt37433759",
+      "tmdb_id": 294607,
+      "id_match": "exact",
+      "raw_title": "Trinity: Season 1"
+     },
+     {
+      "rank": 3,
+      "title": "From",
+      "season": 1,
+      "year": 2022,
+      "imdb_id": "tt9813792",
+      "tmdb_id": 124364,
+      "id_match": "exact",
+      "raw_title": "From: Season 1"
+     },
+     {
       "rank": 4,
+      "title": "Pride and Prejudice",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt36475261",
+      "tmdb_id": 288672,
+      "id_match": "ambiguous",
+      "raw_title": "Pride and Prejudice: Limited Series"
+     },
+     {
+      "rank": 5,
+      "title": "Raising The Cannons",
+      "season": 1,
+      "year": 2026,
+      "imdb_id": "tt43098190",
+      "tmdb_id": 342511,
+      "id_match": "exact",
+      "raw_title": "Raising The Cannons: Season 1"
+     },
+     {
+      "rank": 6,
       "title": "The Hunting Wives",
       "season": 2,
       "year": 2025,
@@ -154,37 +174,7 @@
       "raw_title": "The Hunting Wives: Season 2"
      },
      {
-      "rank": 5,
-      "title": "Selling Sunset",
-      "season": 10,
-      "year": 2019,
-      "imdb_id": "tt9817298",
-      "tmdb_id": 87826,
-      "id_match": "exact",
-      "raw_title": "Selling Sunset: Season 10"
-     },
-     {
-      "rank": 6,
-      "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
-      "season": 1,
-      "year": 2026,
-      "imdb_id": "tt43610460",
-      "tmdb_id": 336605,
-      "id_match": "exact",
-      "raw_title": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1"
-     },
-     {
       "rank": 7,
-      "title": "The Hunting Wives",
-      "season": 1,
-      "year": 2025,
-      "imdb_id": "tt31038430",
-      "tmdb_id": 244447,
-      "id_match": "exact",
-      "raw_title": "The Hunting Wives: Season 1"
-     },
-     {
-      "rank": 8,
       "title": "The Body",
       "season": 1,
       "year": 2026,
@@ -194,24 +184,34 @@
       "raw_title": "The Body: Season 1"
      },
      {
+      "rank": 8,
+      "title": "The Hunting Wives",
+      "season": 1,
+      "year": 2025,
+      "imdb_id": "tt31038430",
+      "tmdb_id": 244447,
+      "id_match": "exact",
+      "raw_title": "The Hunting Wives: Season 1"
+     },
+     {
       "rank": 9,
+      "title": "Danny Go!",
+      "season": 3,
+      "year": 2019,
+      "imdb_id": "tt13158394",
+      "tmdb_id": 258124,
+      "id_match": "exact",
+      "raw_title": "Danny Go!: Season 3"
+     },
+     {
+      "rank": 10,
       "title": "Raw",
       "season": null,
       "year": 1993,
       "imdb_id": "tt0185103",
       "tmdb_id": 4656,
       "id_match": "exact",
-      "raw_title": "Raw: 2026 - December 7, 2026"
-     },
-     {
-      "rank": 10,
-      "title": "From",
-      "season": 1,
-      "year": 2022,
-      "imdb_id": "tt9813792",
-      "tmdb_id": 124364,
-      "id_match": "exact",
-      "raw_title": "From: Season 1"
+      "raw_title": "Raw: 2026 - December 14, 2026"
      }
     ]
    }
@@ -469,20 +469,20 @@
      },
      {
       "rank": 4,
-      "title": "The Polar Express",
-      "season": null,
-      "year": 2004,
-      "imdb_id": "tt0338348",
-      "tmdb_id": 5255,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
       "title": "The Santa Clause 2",
       "season": null,
       "year": 2002,
       "imdb_id": "tt0304669",
       "tmdb_id": 9021,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
+      "title": "The Polar Express",
+      "season": null,
+      "year": 2004,
+      "imdb_id": "tt0338348",
+      "tmdb_id": 5255,
       "id_match": "exact"
      },
      {
@@ -496,6 +496,15 @@
      },
      {
       "rank": 7,
+      "title": "The 12 Dates of Christmas",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39219651",
+      "tmdb_id": 1600653,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
       "title": "Four Christmases",
       "season": null,
       "year": 2008,
@@ -504,21 +513,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "I Love Boosters",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt30827810",
-      "tmdb_id": 1227877,
-      "id_match": "exact"
-     },
-     {
       "rank": 9,
-      "title": "Just Play Dead",
+      "title": "Die Hard",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt36948232",
-      "tmdb_id": 1480574,
+      "year": 1988,
+      "imdb_id": "tt0095016",
+      "tmdb_id": 562,
       "id_match": "exact"
      },
      {
@@ -551,11 +551,11 @@
      },
      {
       "rank": 2,
-      "title": "Love Island: Australia",
+      "title": "General Hospital",
       "season": null,
-      "year": 2018,
-      "imdb_id": "tt8467296",
-      "tmdb_id": 79792,
+      "year": 1963,
+      "imdb_id": "tt0056758",
+      "tmdb_id": 987,
       "id_match": "exact"
      },
      {
@@ -569,6 +569,42 @@
      },
      {
       "rank": 4,
+      "title": "Animal Control",
+      "season": null,
+      "year": 2023,
+      "imdb_id": "tt21376524",
+      "tmdb_id": 214162,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
+      "title": "Love Island: Australia",
+      "season": null,
+      "year": 2018,
+      "imdb_id": "tt8467296",
+      "tmdb_id": 79792,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "The Chosen: The Three Kings",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 7,
+      "title": "The Simpsons",
+      "season": null,
+      "year": 1989,
+      "imdb_id": "tt0096697",
+      "tmdb_id": 456,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
       "title": "The Circle",
       "season": null,
       "year": 2020,
@@ -577,16 +613,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
-      "title": "General Hospital",
-      "season": null,
-      "year": 1963,
-      "imdb_id": "tt0056758",
-      "tmdb_id": 987,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
+      "rank": 9,
       "title": "Next Level Baker",
       "season": null,
       "year": 2025,
@@ -595,39 +622,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 10,
       "title": "Crime in Progress",
       "season": null,
       "year": 2026,
       "imdb_id": "tt39219780",
       "tmdb_id": 308762,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
-      "title": "THE CHOSEN: THE THREE KINGS",
-      "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
-     },
-     {
-      "rank": 9,
-      "title": "The Kardashians",
-      "season": null,
-      "year": 2022,
-      "imdb_id": "tt15791630",
-      "tmdb_id": 154521,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
-      "title": "Abbott Elementary",
-      "season": null,
-      "year": 2021,
-      "imdb_id": "tt14218830",
-      "tmdb_id": 125935,
       "id_match": "exact"
      }
     ]

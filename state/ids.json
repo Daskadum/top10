@@ -35,6 +35,12 @@
   "tmdb_id": 850,
   "year": 1983
  },
+ "movie|a deadly affair the pamela smart story": {
+  "id_match": "exact",
+  "imdb_id": "tt51547873",
+  "tmdb_id": 1831555,
+  "year": 2026
+ },
  "movie|a dogs perfect christmas": {
   "id_match": "exact",
   "imdb_id": "tt38515310",
@@ -69,6 +75,12 @@
   "id_match": "exact",
   "imdb_id": "tt37675123",
   "tmdb_id": 1518204,
+  "year": 2026
+ },
+ "movie|another disaster holiday": {
+  "id_match": "exact",
+  "imdb_id": "tt45862036",
+  "tmdb_id": 1780021,
   "year": 2026
  },
  "movie|apocalypse z new world": {
@@ -269,6 +281,12 @@
   "tmdb_id": 1519780,
   "year": 2026
  },
+ "movie|die hard": {
+  "id_match": "exact",
+  "imdb_id": "tt0095016",
+  "tmdb_id": 562,
+  "year": 1988
+ },
  "movie|die my love": {
   "id_match": "exact",
   "imdb_id": "tt9362736",
@@ -442,6 +460,12 @@
   "imdb_id": "tt4481414",
   "tmdb_id": 400928,
   "year": 2017
+ },
+ "movie|give me some sugah": {
+  "id_match": "exact",
+  "imdb_id": "tt38884617",
+  "tmdb_id": 1559982,
+  "year": 2026
  },
  "movie|gospel of christmas": {
   "id_match": "exact",
@@ -957,6 +981,12 @@
   "id_match": "exact",
   "imdb_id": "tt12042730",
   "tmdb_id": 687163,
+  "year": 2026
+ },
+ "movie|ray gunn": {
+  "id_match": "exact",
+  "imdb_id": "tt18270542",
+  "tmdb_id": 940009,
   "year": 2026
  },
  "movie|real steel": {
@@ -2015,6 +2045,12 @@
   "tmdb_id": 156933,
   "year": 2024
  },
+ "tv|raising the cannons": {
+  "id_match": "exact",
+  "imdb_id": "tt43098190",
+  "tmdb_id": 342511,
+  "year": 2026
+ },
  "tv|raw": {
   "id_match": "exact",
   "imdb_id": "tt0185103",
@@ -2134,6 +2170,12 @@
   "imdb_id": "tt14688458",
   "tmdb_id": 125988,
   "year": 2023
+ },
+ "tv|simpsons": {
+  "id_match": "exact",
+  "imdb_id": "tt0096697",
+  "tmdb_id": 456,
+  "year": 1989
  },
  "tv|sin senos sí hay paraíso": {
   "id_match": "exact",
