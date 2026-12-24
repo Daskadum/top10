@@ -299,6 +299,12 @@
   "tmdb_id": 1033148,
   "year": 2025
  },
+ "movie|dirty harry": {
+  "id_match": "exact",
+  "imdb_id": "tt0066999",
+  "tmdb_id": 984,
+  "year": 1971
+ },
  "movie|dog stars": {
   "id_match": "exact",
   "imdb_id": "tt21285562",
@@ -1097,6 +1103,12 @@
   "tmdb_id": 13767,
   "year": 2006
  },
+ "movie|scrooged": {
+  "id_match": "exact",
+  "imdb_id": "tt0096061",
+  "tmdb_id": 9647,
+  "year": 1988
+ },
  "movie|secret life of pets": {
   "id_match": "exact",
   "imdb_id": "tt2709768",
@@ -1336,6 +1348,12 @@
   "imdb_id": "tt9170070",
   "tmdb_id": 90046,
   "year": 2019
+ },
+ "tv|90 day florida": {
+  "id_match": "exact",
+  "imdb_id": "tt50931130",
+  "tmdb_id": 342304,
+  "year": 2026
  },
  "tv|90 day hunt for love": {
   "id_match": "exact",
@@ -1815,6 +1833,12 @@
   "id_match": "exact",
   "imdb_id": "tt52845870",
   "tmdb_id": 343244,
+  "year": 2026
+ },
+ "tv|imperfect women": {
+  "id_match": "exact",
+  "imdb_id": "tt31937954",
+  "tmdb_id": 108181,
   "year": 2026
  },
  "tv|its florida man": {
