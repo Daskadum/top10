@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:42:52-05:00",
+ "generated_at": "2026-12-23T20:29:50-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -223,8 +223,8 @@
    "movies": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
     "period": [
-     "2026-12-07",
-     "2026-12-13"
+     "2026-12-14",
+     "2026-12-20"
     ],
     "stale": false,
     "items": [
@@ -262,19 +262,30 @@
       "year": 2026,
       "imdb_id": "tt40855841",
       "tmdb_id": 1654581,
-      "id_match": "exact"
+      "id_match": "exact",
+      "raw_title": "Nayyi Navelli (International Original – India)"
      },
      {
       "rank": 5,
+      "title": "Oh. What. Fun.",
+      "season": null,
+      "year": 2025,
+      "imdb_id": "tt31998881",
+      "tmdb_id": 1261825,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
       "title": "The Beast",
       "season": null,
       "year": 2026,
       "imdb_id": "tt29256561",
       "tmdb_id": 1185344,
-      "id_match": "exact"
+      "id_match": "exact",
+      "raw_title": "The Beast (International Original – UK)"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "title": "Candy Cane Lane",
       "season": null,
       "year": 2023,
@@ -283,31 +294,21 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
-      "title": "The Mongoose",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt13611778",
-      "tmdb_id": 1294189,
-      "id_match": "exact"
-     },
-     {
       "rank": 8,
-      "title": "Perfect Liars",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt18351090",
-      "tmdb_id": 1568060,
-      "id_match": "exact",
-      "raw_title": "Perfect Liars / Perfectos Mentirosos"
-     },
-     {
-      "rank": 9,
       "title": "Project Hail Mary",
       "season": null,
       "year": 2026,
       "imdb_id": "tt12042730",
       "tmdb_id": 687163,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "The Mongoose",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt13611778",
+      "tmdb_id": 1294189,
       "id_match": "exact"
      },
      {
@@ -324,8 +325,8 @@
    "series": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
     "period": [
-     "2026-12-07",
-     "2026-12-13"
+     "2026-12-14",
+     "2026-12-20"
     ],
     "stale": false,
     "items": [
@@ -337,10 +338,19 @@
       "imdb_id": "tt27792190",
       "tmdb_id": 250670,
       "id_match": "fuzzy",
-      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns"
+      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns (International Original – Germany)"
      },
      {
       "rank": 2,
+      "title": "Beast Games",
+      "season": null,
+      "year": 2024,
+      "imdb_id": "tt31812476",
+      "tmdb_id": 249522,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
       "title": "The Lord of the Rings: The Rings of Power",
       "season": null,
       "year": 2022,
@@ -349,34 +359,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 3,
-      "title": "Blade Runner 2099",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt18224594",
-      "tmdb_id": 171802,
-      "id_match": "exact"
-     },
-     {
       "rank": 4,
-      "title": "Panchayat",
-      "season": null,
-      "year": 2020,
-      "imdb_id": "tt12004706",
-      "tmdb_id": 101352,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
-      "title": "The Chosen",
-      "season": null,
-      "year": 2019,
-      "imdb_id": "tt5622316",
-      "tmdb_id": 85077,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
       "title": "Reacher",
       "season": null,
       "year": 2022,
@@ -385,22 +368,42 @@
       "id_match": "exact"
      },
      {
+      "rank": 5,
+      "title": "Blade Runner 2099",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt18224594",
+      "tmdb_id": 171802,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "The Chosen",
+      "season": null,
+      "year": 2019,
+      "imdb_id": "tt5622316",
+      "tmdb_id": 85077,
+      "id_match": "exact"
+     },
+     {
       "rank": 7,
+      "title": "Panchayat",
+      "season": null,
+      "year": 2020,
+      "imdb_id": "tt12004706",
+      "tmdb_id": 101352,
+      "id_match": "exact",
+      "raw_title": "Panchayat (International Original – India)"
+     },
+     {
+      "rank": 8,
       "title": "Campus Drivers",
       "season": null,
       "year": 2026,
       "imdb_id": "tt39943756",
       "tmdb_id": 303044,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
-      "title": "The Terminal List",
-      "season": null,
-      "year": 2022,
-      "imdb_id": "tt11743610",
-      "tmdb_id": 120911,
-      "id_match": "exact"
+      "id_match": "exact",
+      "raw_title": "Campus Drivers (International Original – France)"
      },
      {
       "rank": 9,
@@ -413,11 +416,11 @@
      },
      {
       "rank": 10,
-      "title": "Nine to Six",
+      "title": "The Terminal List",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt41743360",
-      "tmdb_id": 310209,
+      "year": 2022,
+      "imdb_id": "tt11743610",
+      "tmdb_id": 120911,
       "id_match": "exact"
      }
     ]
@@ -500,20 +503,20 @@
      },
      {
       "rank": 8,
-      "title": "Four Christmases",
-      "season": null,
-      "year": 2008,
-      "imdb_id": "tt0369436",
-      "tmdb_id": 12193,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
       "title": "Die Hard",
       "season": null,
       "year": 1988,
       "imdb_id": "tt0095016",
       "tmdb_id": 562,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Four Christmases",
+      "season": null,
+      "year": 2008,
+      "imdb_id": "tt0369436",
+      "tmdb_id": 12193,
       "id_match": "exact"
      },
      {
@@ -537,24 +540,6 @@
     "items": [
      {
       "rank": 1,
-      "title": "ABC 20/20",
-      "season": null,
-      "year": null,
-      "imdb_id": "tt0185049",
-      "tmdb_id": 3542,
-      "id_match": "fuzzy"
-     },
-     {
-      "rank": 2,
-      "title": "General Hospital",
-      "season": null,
-      "year": 1963,
-      "imdb_id": "tt0056758",
-      "tmdb_id": 987,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "Only Murders in the Building",
       "season": null,
       "year": 2021,
@@ -563,25 +548,25 @@
       "id_match": "exact"
      },
      {
+      "rank": 2,
+      "title": "ABC 20/20",
+      "season": null,
+      "year": null,
+      "imdb_id": "tt0185049",
+      "tmdb_id": 3542,
+      "id_match": "fuzzy"
+     },
+     {
+      "rank": 3,
+      "title": "General Hospital",
+      "season": null,
+      "year": 1963,
+      "imdb_id": "tt0056758",
+      "tmdb_id": 987,
+      "id_match": "exact"
+     },
+     {
       "rank": 4,
-      "title": "Animal Control",
-      "season": null,
-      "year": 2023,
-      "imdb_id": "tt21376524",
-      "tmdb_id": 214162,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
-      "title": "Love Island: Australia",
-      "season": null,
-      "year": 2018,
-      "imdb_id": "tt8467296",
-      "tmdb_id": 79792,
-      "id_match": "exact"
-     },
-     {
-      "rank": 6,
       "title": "The Chosen: The Three Kings",
       "season": null,
       "year": null,
@@ -590,39 +575,57 @@
       "id_match": "none"
      },
      {
-      "rank": 7,
-      "title": "The Simpsons",
+      "rank": 5,
+      "title": "The Golden Life",
       "season": null,
-      "year": 1989,
-      "imdb_id": "tt0096697",
-      "tmdb_id": 456,
+      "year": 2026,
+      "imdb_id": "tt39602642",
+      "tmdb_id": 313137,
       "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "The Circle",
-      "season": null,
-      "year": 2020,
-      "imdb_id": "tt9581768",
-      "tmdb_id": 97083,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "Next Level Baker",
-      "season": null,
-      "year": 2025,
-      "imdb_id": "tt38642046",
-      "tmdb_id": 297025,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
+      "rank": 6,
       "title": "Crime in Progress",
       "season": null,
       "year": 2026,
       "imdb_id": "tt39219780",
       "tmdb_id": 308762,
+      "id_match": "exact"
+     },
+     {
+      "rank": 7,
+      "title": "Family Guy The Peter Clause",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 8,
+      "title": "Animal Control",
+      "season": null,
+      "year": 2023,
+      "imdb_id": "tt21376524",
+      "tmdb_id": 214162,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Abbott Elementary",
+      "season": null,
+      "year": 2021,
+      "imdb_id": "tt14218830",
+      "tmdb_id": 125935,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Next Level Baker",
+      "season": null,
+      "year": 2025,
+      "imdb_id": "tt38642046",
+      "tmdb_id": 297025,
       "id_match": "exact"
      }
     ]
@@ -1130,6 +1133,15 @@
       "imdb_id": "tt50289081",
       "tmdb_id": 1812061,
       "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Office Christmas Party",
+      "season": null,
+      "year": 2016,
+      "imdb_id": "tt1711525",
+      "tmdb_id": 384682,
+      "id_match": "exact"
      }
     ]
    },
@@ -1325,6 +1337,15 @@
       "year": 1995,
       "imdb_id": "tt0113118",
       "tmdb_id": 10634,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Last Holiday",
+      "season": null,
+      "year": 2006,
+      "imdb_id": "tt0408985",
+      "tmdb_id": 17379,
       "id_match": "exact"
      }
     ]

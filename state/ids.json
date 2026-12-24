@@ -695,6 +695,12 @@
   "tmdb_id": 803796,
   "year": 2025
  },
+ "movie|last holiday": {
+  "id_match": "exact",
+  "imdb_id": "tt0408985",
+  "tmdb_id": 17379,
+  "year": 2006
+ },
  "movie|little fockers": {
   "id_match": "exact",
   "imdb_id": "tt0970866",
@@ -898,6 +904,18 @@
   "imdb_id": "tt37287335",
   "tmdb_id": 1339713,
   "year": 2026
+ },
+ "movie|office christmas party": {
+  "id_match": "exact",
+  "imdb_id": "tt1711525",
+  "tmdb_id": 384682,
+  "year": 2016
+ },
+ "movie|oh what fun": {
+  "id_match": "exact",
+  "imdb_id": "tt31998881",
+  "tmdb_id": 1261825,
+  "year": 2025
  },
  "movie|on the fort day of christmas a bobs burgers holiday short": {
   "id_match": "exact",
@@ -1385,6 +1403,12 @@
   "tmdb_id": 130853,
   "year": 2024
  },
+ "tv|beast games": {
+  "id_match": "exact",
+  "imdb_id": "tt31812476",
+  "tmdb_id": 249522,
+  "year": 2024
+ },
  "tv|beat bobby flay": {
   "id_match": "exact",
   "imdb_id": "tt3205302",
@@ -1720,6 +1744,12 @@
   "imdb_id": "tt1800864",
   "tmdb_id": 34634,
   "year": 2010
+ },
+ "tv|golden life": {
+  "id_match": "exact",
+  "imdb_id": "tt39602642",
+  "tmdb_id": 313137,
+  "year": 2026
  },
  "tv|good daughter": {
   "id_match": "exact",
