@@ -491,6 +491,12 @@
   "tmdb_id": 840464,
   "year": 2026
  },
+ "movie|gremlins": {
+  "id_match": "exact",
+  "imdb_id": "tt0087363",
+  "tmdb_id": 927,
+  "year": 1984
+ },
  "movie|grinch": {
   "id_match": "exact",
   "imdb_id": "tt2709692",
@@ -514,6 +520,12 @@
   "imdb_id": "tt27558577",
   "tmdb_id": 1192548,
   "year": 2023
+ },
+ "movie|harry potter and the philosophers stone": {
+  "id_match": "exact",
+  "imdb_id": "tt0241527",
+  "tmdb_id": 671,
+  "year": 2001
  },
  "movie|heal with the princess of wales": {
   "id_match": "exact",
@@ -611,6 +623,12 @@
   "tmdb_id": 1227877,
   "year": 2026
  },
+ "movie|i want a dog for christmas charlie brown": {
+  "id_match": "exact",
+  "imdb_id": "tt0387301",
+  "tmdb_id": 24251,
+  "year": 2003
+ },
  "movie|i want your sex": {
   "id_match": "exact",
   "imdb_id": "tt32332915",
@@ -676,6 +694,12 @@
   "imdb_id": "tt2911666",
   "tmdb_id": 245891,
   "year": 2014
+ },
+ "movie|jumanji the next level": {
+  "id_match": "exact",
+  "imdb_id": "tt7975244",
+  "tmdb_id": 512200,
+  "year": 2019
  },
  "movie|jumanji welcome to the jungle": {
   "id_match": "exact",
@@ -1643,6 +1667,12 @@
   "tmdb_id": 341780,
   "year": 2026
  },
+ "tv|dexter": {
+  "id_match": "exact",
+  "imdb_id": "tt0773262",
+  "tmdb_id": 1405,
+  "year": 2006
+ },
  "tv|dexter resurrection": {
   "id_match": "exact",
   "imdb_id": "tt33043892",
@@ -1702,6 +1732,12 @@
   "imdb_id": "tt16098700",
   "tmdb_id": 202297,
   "year": 2022
+ },
+ "tv|fraggle rock": {
+  "id_match": "exact",
+  "imdb_id": "tt0085017",
+  "tmdb_id": 2957,
+  "year": 1983
  },
  "tv|frasier": {
   "id_match": "exact",
