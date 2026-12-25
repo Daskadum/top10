@@ -953,6 +953,12 @@
   "tmdb_id": 1433367,
   "year": 2026
  },
+ "movie|onslaught": {
+  "id_match": "exact",
+  "imdb_id": "tt32268691",
+  "tmdb_id": 1284046,
+  "year": 2026
+ },
  "movie|paw patrol the dino movie": {
   "id_match": "exact",
   "imdb_id": "tt29356163",
