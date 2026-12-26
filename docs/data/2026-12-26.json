@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:44:27-05:00",
+ "generated_at": "2026-12-26T12:52:18-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -433,10 +433,10 @@
    "movies": {
     "source_url": "https://www.hulu.com/hub/movies/collections/10022",
     "period": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ],
-    "stale": true,
+    "stale": false,
     "items": [
      {
       "rank": 1,
@@ -458,20 +458,20 @@
      },
      {
       "rank": 3,
-      "title": "The Holiday",
-      "season": null,
-      "year": 2006,
-      "imdb_id": "tt0457939",
-      "tmdb_id": 1581,
-      "id_match": "exact"
-     },
-     {
-      "rank": 4,
       "title": "A Christmas Story",
       "season": null,
       "year": 1983,
       "imdb_id": "tt0085334",
       "tmdb_id": 850,
+      "id_match": "exact"
+     },
+     {
+      "rank": 4,
+      "title": "The Holiday",
+      "season": null,
+      "year": 2006,
+      "imdb_id": "tt0457939",
+      "tmdb_id": 1581,
       "id_match": "exact"
      },
      {
@@ -485,15 +485,6 @@
      },
      {
       "rank": 6,
-      "title": "The Santa Clause 2",
-      "season": null,
-      "year": 2002,
-      "imdb_id": "tt0304669",
-      "tmdb_id": 9021,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "Die Hard",
       "season": null,
       "year": 1988,
@@ -502,12 +493,21 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "The 12 Dates of Christmas",
+      "rank": 7,
+      "title": "The Santa Clause 2",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt39219651",
-      "tmdb_id": 1600653,
+      "year": 2002,
+      "imdb_id": "tt0304669",
+      "tmdb_id": 9021,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "Jingle All The Way",
+      "season": null,
+      "year": 1996,
+      "imdb_id": "tt0116705",
+      "tmdb_id": 9279,
       "id_match": "exact"
      },
      {
@@ -521,27 +521,26 @@
      },
      {
       "rank": 10,
-      "title": "Jingle All The Way",
+      "title": "Jack Frost",
       "season": null,
-      "year": 1996,
-      "imdb_id": "tt0116705",
-      "tmdb_id": 9279,
-      "id_match": "exact"
+      "year": 1998,
+      "imdb_id": "tt0141109",
+      "tmdb_id": 9745,
+      "id_match": "ambiguous"
      }
-    ],
-    "error": "no movies"
+    ]
    },
    "series": {
     "source_url": "https://www.hulu.com/hub/tv/collections/9979",
     "period": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ],
-    "stale": true,
+    "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Clint Eastwood: The Last Cowboy",
+      "title": "Disney Parks Magical Christmas Day Parade",
       "season": null,
       "year": null,
       "imdb_id": null,
@@ -559,15 +558,6 @@
      },
      {
       "rank": 3,
-      "title": "ABC 20/20",
-      "season": null,
-      "year": null,
-      "imdb_id": "tt0185049",
-      "tmdb_id": 3542,
-      "id_match": "fuzzy"
-     },
-     {
-      "rank": 4,
       "title": "Killer on the Bridge: New Twist New Trial: IMPACT x Nightline",
       "season": null,
       "year": null,
@@ -576,7 +566,25 @@
       "id_match": "none"
      },
      {
+      "rank": 4,
+      "title": "ABC 20/20",
+      "season": null,
+      "year": null,
+      "imdb_id": "tt0185049",
+      "tmdb_id": 3542,
+      "id_match": "fuzzy"
+     },
+     {
       "rank": 5,
+      "title": "Clint Eastwood: The Last Cowboy",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 6,
       "title": "General Hospital",
       "season": null,
       "year": 1963,
@@ -585,7 +593,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "title": "Family Guy The Peter Clause",
       "season": null,
       "year": null,
@@ -594,7 +602,7 @@
       "id_match": "none"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "Bob's Burgers",
       "season": null,
       "year": 2011,
@@ -603,34 +611,24 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 9,
+      "title": "Crime in Progress",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39219780",
+      "tmdb_id": 308762,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
       "title": "The Chosen: The Three Kings",
       "season": null,
       "year": null,
       "imdb_id": null,
       "tmdb_id": null,
       "id_match": "none"
-     },
-     {
-      "rank": 9,
-      "title": "A Christmas Carol (2019)",
-      "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
-     },
-     {
-      "rank": 10,
-      "title": "ABC World News Tonight With David Muir",
-      "season": null,
-      "year": 1948,
-      "imdb_id": "tt0184090",
-      "tmdb_id": 1770,
-      "id_match": "fuzzy"
      }
-    ],
-    "error": "no series"
+    ]
    }
   },
   "disney_plus": {
