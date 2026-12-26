@@ -533,6 +533,12 @@
   "tmdb_id": 1841488,
   "year": 2026
  },
+ "movie|heart of the beast": {
+  "id_match": "exact",
+  "imdb_id": "tt7526136",
+  "tmdb_id": 1263337,
+  "year": 2026
+ },
  "movie|heartland": {
   "id_match": "exact",
   "imdb_id": "tt38213251",

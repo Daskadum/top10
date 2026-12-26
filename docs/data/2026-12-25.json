@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:39:32-05:00",
+ "generated_at": "2026-12-25T20:12:17-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -449,15 +449,6 @@
      },
      {
       "rank": 2,
-      "title": "The Holiday",
-      "season": null,
-      "year": 2006,
-      "imdb_id": "tt0457939",
-      "tmdb_id": 1581,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "National Lampoon's Christmas Vacation",
       "season": null,
       "year": 1989,
@@ -466,12 +457,21 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
-      "title": "The Santa Clause 2",
+      "rank": 3,
+      "title": "The Holiday",
       "season": null,
-      "year": 2002,
-      "imdb_id": "tt0304669",
-      "tmdb_id": 9021,
+      "year": 2006,
+      "imdb_id": "tt0457939",
+      "tmdb_id": 1581,
+      "id_match": "exact"
+     },
+     {
+      "rank": 4,
+      "title": "A Christmas Story",
+      "season": null,
+      "year": 1983,
+      "imdb_id": "tt0085334",
+      "tmdb_id": 850,
       "id_match": "exact"
      },
      {
@@ -485,29 +485,29 @@
      },
      {
       "rank": 6,
-      "title": "A Christmas Story",
+      "title": "The Santa Clause 2",
       "season": null,
-      "year": 1983,
-      "imdb_id": "tt0085334",
-      "tmdb_id": 850,
+      "year": 2002,
+      "imdb_id": "tt0304669",
+      "tmdb_id": 9021,
       "id_match": "exact"
      },
      {
       "rank": 7,
-      "title": "The 12 Dates of Christmas",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39219651",
-      "tmdb_id": 1600653,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
       "title": "Die Hard",
       "season": null,
       "year": 1988,
       "imdb_id": "tt0095016",
       "tmdb_id": 562,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "The 12 Dates of Christmas",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39219651",
+      "tmdb_id": 1600653,
       "id_match": "exact"
      },
      {
@@ -540,6 +540,15 @@
     "items": [
      {
       "rank": 1,
+      "title": "Clint Eastwood: The Last Cowboy",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 2,
       "title": "Only Murders in the Building",
       "season": null,
       "year": 2021,
@@ -548,7 +557,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "title": "ABC 20/20",
       "season": null,
       "year": null,
@@ -557,17 +566,8 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 3,
-      "title": "General Hospital",
-      "season": null,
-      "year": 1963,
-      "imdb_id": "tt0056758",
-      "tmdb_id": 987,
-      "id_match": "exact"
-     },
-     {
       "rank": 4,
-      "title": "The Chosen: The Three Kings",
+      "title": "Killer on the Bridge: New Twist New Trial: IMPACT x Nightline",
       "season": null,
       "year": null,
       "imdb_id": null,
@@ -576,24 +576,15 @@
      },
      {
       "rank": 5,
-      "title": "The Golden Life",
+      "title": "General Hospital",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt39602642",
-      "tmdb_id": 313137,
+      "year": 1963,
+      "imdb_id": "tt0056758",
+      "tmdb_id": 987,
       "id_match": "exact"
      },
      {
       "rank": 6,
-      "title": "Crime in Progress",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39219780",
-      "tmdb_id": 308762,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "Family Guy The Peter Clause",
       "season": null,
       "year": null,
@@ -602,31 +593,40 @@
       "id_match": "none"
      },
      {
-      "rank": 8,
-      "title": "Animal Control",
+      "rank": 7,
+      "title": "Bob's Burgers",
       "season": null,
-      "year": 2023,
-      "imdb_id": "tt21376524",
-      "tmdb_id": 214162,
+      "year": 2011,
+      "imdb_id": "tt1561755",
+      "tmdb_id": 32726,
       "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "The Chosen: The Three Kings",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
      },
      {
       "rank": 9,
-      "title": "Abbott Elementary",
+      "title": "A Christmas Carol (2019)",
       "season": null,
-      "year": 2021,
-      "imdb_id": "tt14218830",
-      "tmdb_id": 125935,
-      "id_match": "exact"
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
      },
      {
       "rank": 10,
-      "title": "Next Level Baker",
+      "title": "ABC World News Tonight With David Muir",
       "season": null,
-      "year": 2025,
-      "imdb_id": "tt38642046",
-      "tmdb_id": 297025,
-      "id_match": "exact"
+      "year": 1948,
+      "imdb_id": "tt0184090",
+      "tmdb_id": 1770,
+      "id_match": "fuzzy"
      }
     ]
    }
@@ -807,7 +807,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 8,
       "title": "Marvel Recap",
       "season": null,
       "year": 2026,
@@ -816,7 +816,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
+      "rank": 9,
       "title": "VisionQuest",
       "season": null,
       "year": 2026,
@@ -1039,18 +1039,18 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-25",
      "2026-12-25"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Home Alone 2: Lost in New York",
+      "title": "Heart of the Beast",
       "season": null,
-      "year": 1992,
-      "imdb_id": "tt0104431",
-      "tmdb_id": 772,
+      "year": 2026,
+      "imdb_id": "tt7526136",
+      "tmdb_id": 1263337,
       "id_match": "exact"
      },
      {
@@ -1139,7 +1139,7 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-25",
      "2026-12-25"
     ],
     "stale": false,
@@ -1314,6 +1314,15 @@
      },
      {
       "rank": 8,
+      "title": "It's a Wonderful Life",
+      "season": null,
+      "year": 1946,
+      "imdb_id": "tt0038650",
+      "tmdb_id": 1585,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
       "title": "Shrek the Third",
       "season": null,
       "year": 2007,
@@ -1322,7 +1331,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "title": "Last Holiday",
       "season": null,
       "year": 2006,
