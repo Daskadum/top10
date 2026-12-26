@@ -521,11 +521,23 @@
   "tmdb_id": 1192548,
   "year": 2023
  },
+ "movie|harry potter and the chamber of secrets": {
+  "id_match": "exact",
+  "imdb_id": "tt0295297",
+  "tmdb_id": 672,
+  "year": 2002
+ },
  "movie|harry potter and the philosophers stone": {
   "id_match": "exact",
   "imdb_id": "tt0241527",
   "tmdb_id": 671,
   "year": 2001
+ },
+ "movie|harry potter and the prisoner of azkaban": {
+  "id_match": "exact",
+  "imdb_id": "tt0304141",
+  "tmdb_id": 673,
+  "year": 2004
  },
  "movie|heal with the princess of wales": {
   "id_match": "exact",
@@ -676,6 +688,12 @@
   "imdb_id": "tt0038650",
   "tmdb_id": 1585,
   "year": 1946
+ },
+ "movie|its christmastime again charlie brown": {
+  "id_match": "exact",
+  "imdb_id": "tt0104534",
+  "tmdb_id": 23998,
+  "year": 1992
  },
  "movie|its the great pumpkin charlie brown": {
   "id_match": "exact",
@@ -904,6 +922,12 @@
   "imdb_id": "tt0864835",
   "tmdb_id": 82703,
   "year": 2014
+ },
+ "movie|muppet christmas carol": {
+  "id_match": "exact",
+  "imdb_id": "tt0104940",
+  "tmdb_id": 10437,
+  "year": 1992
  },
  "movie|my brothers killer": {
   "id_match": "exact",
