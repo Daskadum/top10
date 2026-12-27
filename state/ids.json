@@ -1241,6 +1241,12 @@
   "tmdb_id": 1780407,
   "year": 2026
  },
+ "movie|spa weekend": {
+  "id_match": "exact",
+  "imdb_id": "tt33305867",
+  "tmdb_id": 1341138,
+  "year": 2026
+ },
  "movie|spiderman brand new day": {
   "id_match": "exact",
   "imdb_id": "tt22084616",
