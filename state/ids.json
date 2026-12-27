@@ -1241,6 +1241,12 @@
   "tmdb_id": 1780407,
   "year": 2026
  },
+ "movie|snoopy presents for auld lang syne": {
+  "id_match": "exact",
+  "imdb_id": "tt15553258",
+  "tmdb_id": 881211,
+  "year": 2021
+ },
  "movie|spa weekend": {
   "id_match": "exact",
   "imdb_id": "tt33305867",
@@ -1871,6 +1877,12 @@
   "tmdb_id": 253896,
   "year": 2024
  },
+ "tv|harry potter": {
+  "id_match": "exact",
+  "imdb_id": "tt13918446",
+  "tmdb_id": 224377,
+  "year": 2026
+ },
  "tv|harry potter wizards of baking": {
   "id_match": "exact",
   "imdb_id": "tt32374361",
@@ -2026,6 +2038,12 @@
   "imdb_id": "tt36849871",
   "tmdb_id": 290856,
   "year": 2026
+ },
+ "tv|men in blazers show": {
+  "id_match": "exact",
+  "imdb_id": "tt4380154",
+  "tmdb_id": 213372,
+  "year": 2014
  },
  "tv|mickeys christmas tales": {
   "id_match": "exact",
