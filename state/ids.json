@@ -131,6 +131,12 @@
   "tmdb_id": 299534,
   "year": 2019
  },
+ "movie|avengers infinity war": {
+  "id_match": "exact",
+  "imdb_id": "tt4154756",
+  "tmdb_id": 299536,
+  "year": 2018
+ },
  "movie|bad day": {
   "id_match": "exact",
   "imdb_id": "tt37593192",
@@ -533,6 +539,18 @@
   "tmdb_id": 672,
   "year": 2002
  },
+ "movie|harry potter and the goblet of fire": {
+  "id_match": "exact",
+  "imdb_id": "tt0330373",
+  "tmdb_id": 674,
+  "year": 2005
+ },
+ "movie|harry potter and the order of the phoenix": {
+  "id_match": "exact",
+  "imdb_id": "tt0373889",
+  "tmdb_id": 675,
+  "year": 2007
+ },
  "movie|harry potter and the philosophers stone": {
   "id_match": "exact",
   "imdb_id": "tt0241527",
@@ -736,6 +754,12 @@
   "imdb_id": "tt2283362",
   "tmdb_id": 353486,
   "year": 2017
+ },
+ "movie|jurassic park": {
+  "id_match": "exact",
+  "imdb_id": "tt0107290",
+  "tmdb_id": 329,
+  "year": 1993
  },
  "movie|just play dead": {
   "id_match": "exact",
@@ -1486,6 +1510,12 @@
   "imdb_id": "tt21376524",
   "tmdb_id": 214162,
   "year": 2023
+ },
+ "tv|animal oddballs": {
+  "id_match": "exact",
+  "imdb_id": "tt50930548",
+  "tmdb_id": 343816,
+  "year": 2026
  },
  "tv|awkwafina the unlikely cook": {
   "id_match": "exact",
