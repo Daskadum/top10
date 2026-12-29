@@ -125,6 +125,18 @@
   "tmdb_id": 816,
   "year": 1997
  },
+ "movie|avengers": {
+  "id_match": "exact",
+  "imdb_id": "tt0848228",
+  "tmdb_id": 24428,
+  "year": 2012
+ },
+ "movie|avengers age of ultron": {
+  "id_match": "exact",
+  "imdb_id": "tt2395427",
+  "tmdb_id": 99861,
+  "year": 2015
+ },
  "movie|avengers endgame": {
   "id_match": "exact",
   "imdb_id": "tt4154796",
@@ -544,6 +556,12 @@
   "imdb_id": "tt0330373",
   "tmdb_id": 674,
   "year": 2005
+ },
+ "movie|harry potter and the halfblood prince": {
+  "id_match": "exact",
+  "imdb_id": "tt0417741",
+  "tmdb_id": 767,
+  "year": 2009
  },
  "movie|harry potter and the order of the phoenix": {
   "id_match": "exact",
