@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:07:42-05:00",
+ "generated_at": "2026-12-28T22:43:17-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -262,8 +262,7 @@
       "year": 2026,
       "imdb_id": "tt40855841",
       "tmdb_id": 1654581,
-      "id_match": "exact",
-      "raw_title": "Nayyi Navelli (International Original – India)"
+      "id_match": "exact"
      },
      {
       "rank": 5,
@@ -281,8 +280,7 @@
       "year": 2026,
       "imdb_id": "tt29256561",
       "tmdb_id": 1185344,
-      "id_match": "exact",
-      "raw_title": "The Beast (International Original – UK)"
+      "id_match": "exact"
      },
      {
       "rank": 7,
@@ -338,7 +336,7 @@
       "imdb_id": "tt27792190",
       "tmdb_id": 250670,
       "id_match": "fuzzy",
-      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns (International Original – Germany)"
+      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns"
      },
      {
       "rank": 2,
@@ -392,8 +390,7 @@
       "year": 2020,
       "imdb_id": "tt12004706",
       "tmdb_id": 101352,
-      "id_match": "exact",
-      "raw_title": "Panchayat (International Original – India)"
+      "id_match": "exact"
      },
      {
       "rank": 8,
@@ -402,8 +399,7 @@
       "year": 2026,
       "imdb_id": "tt39943756",
       "tmdb_id": 303044,
-      "id_match": "exact",
-      "raw_title": "Campus Drivers (International Original – France)"
+      "id_match": "exact"
      },
      {
       "rank": 9,
@@ -686,7 +682,7 @@
       "year": 2026,
       "imdb_id": null,
       "tmdb_id": 1824966,
-      "id_match": "ambiguous"
+      "id_match": "exact"
      },
      {
       "rank": 6,
