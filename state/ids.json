@@ -791,6 +791,12 @@
   "tmdb_id": 329,
   "year": 1993
  },
+ "movie|juror 2": {
+  "id_match": "exact",
+  "imdb_id": "tt27403986",
+  "tmdb_id": 1106739,
+  "year": 2024
+ },
  "movie|just play dead": {
   "id_match": "exact",
   "imdb_id": "tt36948232",
@@ -1282,6 +1288,12 @@
   "imdb_id": "tt0413267",
   "tmdb_id": 810,
   "year": 2007
+ },
+ "movie|shutter island": {
+  "id_match": "exact",
+  "imdb_id": "tt1130884",
+  "tmdb_id": 11324,
+  "year": 2010
  },
  "movie|sing": {
   "id_match": "exact",
@@ -1859,6 +1871,12 @@
   "tmdb_id": 202297,
   "year": 2022
  },
+ "tv|fixer upper chip bought a mansion": {
+  "id_match": "exact",
+  "imdb_id": "tt50614217",
+  "tmdb_id": 339979,
+  "year": 2026
+ },
  "tv|fraggle rock": {
   "id_match": "exact",
   "imdb_id": "tt0085017",
@@ -2003,6 +2021,12 @@
   "tmdb_id": 68598,
   "year": 2014
  },
+ "tv|home town": {
+  "id_match": "exact",
+  "imdb_id": "tt6666966",
+  "tmdb_id": 71359,
+  "year": 2016
+ },
  "tv|hunting wives": {
   "id_match": "exact",
   "imdb_id": "tt31038430",
@@ -2109,6 +2133,12 @@
   "id_match": "exact",
   "imdb_id": "tt50141720",
   "tmdb_id": 342695,
+  "year": 2026
+ },
+ "tv|making magic": {
+  "id_match": "exact",
+  "imdb_id": "tt54175899",
+  "tmdb_id": 346891,
   "year": 2026
  },
  "tv|margos got money troubles": {
@@ -2374,6 +2404,12 @@
   "imdb_id": "tt21906238",
   "tmdb_id": 208921,
   "year": 2024
+ },
+ "tv|rookie": {
+  "id_match": "exact",
+  "imdb_id": "tt7587890",
+  "tmdb_id": 79744,
+  "year": 2018
  },
  "tv|salishs 12 games of christmas": {
   "id_match": "exact",
