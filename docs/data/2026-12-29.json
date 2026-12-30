@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:21:48-05:00",
+ "generated_at": "2026-12-29T20:53:22-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -8,31 +8,22 @@
    "movies": {
     "source_url": "https://www.netflix.com/tudum/top10/",
     "period": [
-     "2026-12-14",
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-27"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "Bad Day",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt37593192",
-      "tmdb_id": 1515392,
+      "imdb_id": "tt36408401",
+      "tmdb_id": 1457866,
       "id_match": "exact"
      },
      {
       "rank": 2,
-      "title": "Give Me Some Sugah",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt38884617",
-      "tmdb_id": 1559982,
-      "id_match": "exact"
-     },
-     {
-      "rank": 3,
       "title": "Dr. Seuss' The Grinch",
       "season": null,
       "year": 2020,
@@ -41,16 +32,16 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 4,
-      "title": "A Deadly Affair: The Pamela Smart Story",
+      "rank": 3,
+      "title": "Give Me Some Sugah",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt51547873",
-      "tmdb_id": 1831555,
+      "imdb_id": "tt38884617",
+      "tmdb_id": 1559982,
       "id_match": "exact"
      },
      {
-      "rank": 5,
+      "rank": 4,
       "title": "Ray Gunn",
       "season": null,
       "year": 2026,
@@ -59,48 +50,57 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
-      "title": "Another Disaster Holiday",
+      "rank": 5,
+      "title": "Bad Day",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt45862036",
-      "tmdb_id": 1780021,
+      "imdb_id": "tt37593192",
+      "tmdb_id": 1515392,
+      "id_match": "exact"
+     },
+     {
+      "rank": 6,
+      "title": "How the Grinch Stole Christmas",
+      "season": null,
+      "year": 2000,
+      "imdb_id": "tt0170016",
+      "tmdb_id": 8871,
       "id_match": "exact"
      },
      {
       "rank": 7,
-      "title": "In a Holidaze",
+      "title": "A Deadly Affair: The Pamela Smart Story",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt34691287",
-      "tmdb_id": 1588626,
+      "imdb_id": "tt51547873",
+      "tmdb_id": 1831555,
       "id_match": "exact"
      },
      {
       "rank": 8,
-      "title": "Steps",
+      "title": "Superman",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt14413964",
-      "tmdb_id": 1595124,
-      "id_match": "exact"
+      "year": 2025,
+      "imdb_id": "tt5950044",
+      "tmdb_id": 1061474,
+      "id_match": "ambiguous"
      },
      {
       "rank": 9,
-      "title": "Gifted",
+      "title": "The Christmas Chronicles",
       "season": null,
-      "year": 2017,
-      "imdb_id": "tt4481414",
-      "tmdb_id": 400928,
+      "year": 2018,
+      "imdb_id": "tt2990140",
+      "tmdb_id": 527435,
       "id_match": "exact"
      },
      {
       "rank": 10,
-      "title": "Guarding Stars",
+      "title": "One Last Shot",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt6611324",
-      "tmdb_id": 1551025,
+      "imdb_id": "tt37971717",
+      "tmdb_id": 1607127,
       "id_match": "exact"
      }
     ]
@@ -108,53 +108,23 @@
    "series": {
     "source_url": "https://www.netflix.com/tudum/top10/tv",
     "period": [
-     "2026-12-14",
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-27"
     ],
     "stale": false,
     "items": [
      {
       "rank": 1,
-      "title": "The Murder of JonBenét Ramsey",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt31614143",
-      "tmdb_id": 270596,
+      "title": "Emily in Paris",
+      "season": 6,
+      "year": 2020,
+      "imdb_id": "tt8962124",
+      "tmdb_id": 82596,
       "id_match": "exact",
-      "raw_title": "The Murder of JonBenét Ramsey: Limited Series"
+      "raw_title": "Emily in Paris: Season 6"
      },
      {
       "rank": 2,
-      "title": "Trinity",
-      "season": 1,
-      "year": 2026,
-      "imdb_id": "tt37433759",
-      "tmdb_id": 294607,
-      "id_match": "exact",
-      "raw_title": "Trinity: Season 1"
-     },
-     {
-      "rank": 3,
-      "title": "From",
-      "season": 1,
-      "year": 2022,
-      "imdb_id": "tt9813792",
-      "tmdb_id": 124364,
-      "id_match": "exact",
-      "raw_title": "From: Season 1"
-     },
-     {
-      "rank": 4,
-      "title": "Pride and Prejudice",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt36475261",
-      "tmdb_id": 288672,
-      "id_match": "ambiguous",
-      "raw_title": "Pride and Prejudice: Limited Series"
-     },
-     {
-      "rank": 5,
       "title": "Raising The Cannons",
       "season": 1,
       "year": 2026,
@@ -164,37 +134,77 @@
       "raw_title": "Raising The Cannons: Season 1"
      },
      {
-      "rank": 6,
-      "title": "The Hunting Wives",
-      "season": 2,
-      "year": 2025,
-      "imdb_id": "tt31038430",
-      "tmdb_id": 244447,
+      "rank": 3,
+      "title": "The Murder of JonBenét Ramsey",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt31614143",
+      "tmdb_id": 270596,
       "id_match": "exact",
-      "raw_title": "The Hunting Wives: Season 2"
+      "raw_title": "The Murder of JonBenét Ramsey: Limited Series"
+     },
+     {
+      "rank": 4,
+      "title": "From",
+      "season": 1,
+      "year": 2022,
+      "imdb_id": "tt9813792",
+      "tmdb_id": 124364,
+      "id_match": "exact",
+      "raw_title": "From: Season 1"
+     },
+     {
+      "rank": 5,
+      "title": "Goliath",
+      "season": 1,
+      "year": 2016,
+      "imdb_id": "tt4687880",
+      "tmdb_id": 67384,
+      "id_match": "exact",
+      "raw_title": "Goliath: Season 1"
+     },
+     {
+      "rank": 6,
+      "title": "Trinity",
+      "season": 1,
+      "year": 2026,
+      "imdb_id": "tt37433759",
+      "tmdb_id": 294607,
+      "id_match": "exact",
+      "raw_title": "Trinity: Season 1"
      },
      {
       "rank": 7,
-      "title": "The Body",
-      "season": 1,
-      "year": 2026,
-      "imdb_id": "tt8014982",
-      "tmdb_id": 291507,
+      "title": "Raw",
+      "season": null,
+      "year": 1993,
+      "imdb_id": "tt0185103",
+      "tmdb_id": 4656,
       "id_match": "exact",
-      "raw_title": "The Body: Season 1"
+      "raw_title": "Raw: 2026 - December 21, 2026"
      },
      {
       "rank": 8,
-      "title": "The Hunting Wives",
+      "title": "Unaccustomed Earth",
       "season": 1,
-      "year": 2025,
-      "imdb_id": "tt31038430",
-      "tmdb_id": 244447,
+      "year": 2026,
+      "imdb_id": "tt36634761",
+      "tmdb_id": 289729,
       "id_match": "exact",
-      "raw_title": "The Hunting Wives: Season 1"
+      "raw_title": "Unaccustomed Earth: Season 1"
      },
      {
       "rank": 9,
+      "title": "Pride and Prejudice",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt36475261",
+      "tmdb_id": 288672,
+      "id_match": "ambiguous",
+      "raw_title": "Pride and Prejudice: Limited Series"
+     },
+     {
+      "rank": 10,
       "title": "Danny Go!",
       "season": 3,
       "year": 2019,
@@ -202,16 +212,6 @@
       "tmdb_id": 258124,
       "id_match": "exact",
       "raw_title": "Danny Go!: Season 3"
-     },
-     {
-      "rank": 10,
-      "title": "Raw",
-      "season": null,
-      "year": 1993,
-      "imdb_id": "tt0185103",
-      "tmdb_id": 4656,
-      "id_match": "exact",
-      "raw_title": "Raw: 2026 - December 14, 2026"
      }
     ]
    }
@@ -440,6 +440,15 @@
     "items": [
      {
       "rank": 1,
+      "title": "The Rivals of Amziah King",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt27706593",
+      "tmdb_id": 1124142,
+      "id_match": "exact"
+     },
+     {
+      "rank": 2,
       "title": "Home Alone 2: Lost in New York",
       "season": null,
       "year": 1992,
@@ -448,7 +457,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "title": "The Holiday",
       "season": null,
       "year": 2006,
@@ -457,7 +466,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "title": "Just Play Dead",
       "season": null,
       "year": 2026,
@@ -466,34 +475,16 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
-      "title": "Forbidden Fruits",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt30691214",
-      "tmdb_id": 1450527,
-      "id_match": "exact"
-     },
-     {
       "rank": 5,
-      "title": "Die Hard",
+      "title": "Jumanji: Welcome to the Jungle",
       "season": null,
-      "year": 1988,
-      "imdb_id": "tt0095016",
-      "tmdb_id": 562,
+      "year": 2017,
+      "imdb_id": "tt2283362",
+      "tmdb_id": 353486,
       "id_match": "exact"
      },
      {
       "rank": 6,
-      "title": "National Lampoon's Christmas Vacation",
-      "season": null,
-      "year": 1989,
-      "imdb_id": "tt0097958",
-      "tmdb_id": 5825,
-      "id_match": "exact"
-     },
-     {
-      "rank": 7,
       "title": "The Dog Stars",
       "season": null,
       "year": 2026,
@@ -502,30 +493,39 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
-      "title": "A Christmas Story",
-      "season": null,
-      "year": 1983,
-      "imdb_id": "tt0085334",
-      "tmdb_id": 850,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
-      "title": "The Santa Clause 2",
-      "season": null,
-      "year": 2002,
-      "imdb_id": "tt0304669",
-      "tmdb_id": 9021,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
+      "rank": 7,
       "title": "Runner",
       "season": null,
       "year": 2026,
       "imdb_id": "tt31349844",
       "tmdb_id": 1377237,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
+      "title": "Jumanji: The Next Level",
+      "season": null,
+      "year": 2019,
+      "imdb_id": "tt7975244",
+      "tmdb_id": 512200,
+      "id_match": "exact"
+     },
+     {
+      "rank": 9,
+      "title": "Die Hard",
+      "season": null,
+      "year": 1988,
+      "imdb_id": "tt0095016",
+      "tmdb_id": 562,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Forbidden Fruits",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt30691214",
+      "tmdb_id": 1450527,
       "id_match": "exact"
      }
     ]
@@ -754,6 +754,15 @@
      },
      {
       "rank": 2,
+      "title": "Planet Weird",
+      "season": null,
+      "year": 2025,
+      "imdb_id": "tt34902642",
+      "tmdb_id": 283143,
+      "id_match": "exact"
+     },
+     {
+      "rank": 3,
       "title": "Percy Jackson and the Olympians",
       "season": null,
       "year": 2023,
@@ -762,7 +771,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "title": "Only Murders in the Building",
       "season": null,
       "year": 2021,
@@ -771,7 +780,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "title": "Loki",
       "season": null,
       "year": 2021,
@@ -780,7 +789,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
+      "rank": 6,
       "title": "Bluey Compilations",
       "season": null,
       "year": 2026,
@@ -789,7 +798,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "title": "VisionQuest",
       "season": null,
       "year": 2026,
@@ -798,7 +807,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "Family Guy The Peter Clause",
       "season": null,
       "year": null,
@@ -807,7 +816,7 @@
       "id_match": "none"
      },
      {
-      "rank": 8,
+      "rank": 10,
       "title": "Abbott Elementary",
       "season": null,
       "year": 2021,
@@ -1030,7 +1039,7 @@
    "movies": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-29",
      "2026-12-29"
     ],
     "stale": false,
@@ -1130,7 +1139,7 @@
    "series": {
     "source_url": "https://streamscope.app/paramount-plus",
     "period": [
-     null,
+     "2026-12-29",
      "2026-12-29"
     ],
     "stale": false,

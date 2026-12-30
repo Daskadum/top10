@@ -227,6 +227,12 @@
   "tmdb_id": 1117898,
   "year": 2026
  },
+ "movie|christmas chronicles": {
+  "id_match": "exact",
+  "imdb_id": "tt2990140",
+  "tmdb_id": 527435,
+  "year": 2018
+ },
  "movie|christmas with the kranks": {
   "id_match": "exact",
   "imdb_id": "tt0388419",
@@ -477,6 +483,12 @@
   "id_match": "exact",
   "imdb_id": "tt23148884",
   "tmdb_id": 1757386,
+  "year": 2026
+ },
+ "movie|further misadventures of cliff booth": {
+  "id_match": "exact",
+  "imdb_id": "tt36408401",
+  "tmdb_id": 1457866,
   "year": 2026
  },
  "movie|get out": {
@@ -1037,6 +1049,12 @@
   "tmdb_id": 1828828,
   "year": 2026
  },
+ "movie|one last shot": {
+  "id_match": "exact",
+  "imdb_id": "tt37971717",
+  "tmdb_id": 1607127,
+  "year": 2026
+ },
  "movie|one mile chapter one": {
   "id_match": "exact",
   "imdb_id": "tt24326458",
@@ -1162,6 +1180,12 @@
   "imdb_id": "tt2357291",
   "tmdb_id": 172385,
   "year": 2014
+ },
+ "movie|rivals of amziah king": {
+  "id_match": "exact",
+  "imdb_id": "tt27706593",
+  "tmdb_id": 1124142,
+  "year": 2026
  },
  "movie|rob lowe the outsider": {
   "id_match": "exact",
@@ -1805,6 +1829,12 @@
   "tmdb_id": 258165,
   "year": 2026
  },
+ "tv|emily in paris": {
+  "id_match": "exact",
+  "imdb_id": "tt8962124",
+  "tmdb_id": 82596,
+  "year": 2020
+ },
  "tv|everybody loves raymond": {
   "id_match": "exact",
   "imdb_id": "tt0115167",
@@ -1906,6 +1936,12 @@
   "imdb_id": "tt39602642",
   "tmdb_id": 313137,
   "year": 2026
+ },
+ "tv|goliath": {
+  "id_match": "exact",
+  "imdb_id": "tt4687880",
+  "tmdb_id": 67384,
+  "year": 2016
  },
  "tv|good daughter": {
   "id_match": "exact",
@@ -2243,6 +2279,12 @@
   "tmdb_id": 275139,
   "year": 2026
  },
+ "tv|planet weird": {
+  "id_match": "exact",
+  "imdb_id": "tt34902642",
+  "tmdb_id": 283143,
+  "year": 2025
+ },
  "tv|power": {
   "id_match": "exact",
   "imdb_id": "tt3281796",
@@ -2530,6 +2572,12 @@
   "imdb_id": "tt16358384",
   "tmdb_id": 153312,
   "year": 2022
+ },
+ "tv|unaccustomed earth": {
+  "id_match": "exact",
+  "imdb_id": "tt36634761",
+  "tmdb_id": 289729,
+  "year": 2026
  },
  "tv|visionquest": {
   "id_match": "exact",
