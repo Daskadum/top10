@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:06:00-05:00",
+ "generated_at": "2026-12-30T20:43:46-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -223,8 +223,8 @@
    "movies": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
     "period": [
-     "2026-12-14",
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-27"
     ],
     "stale": false,
     "items": [
@@ -239,11 +239,11 @@
      },
      {
       "rank": 2,
-      "title": "Clashing Through the Snow",
+      "title": "Verity",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt39316936",
-      "tmdb_id": 1611767,
+      "imdb_id": "tt32261958",
+      "tmdb_id": 1283515,
       "id_match": "exact"
      },
      {
@@ -257,15 +257,24 @@
      },
      {
       "rank": 4,
-      "title": "Nayyi Navelli",
+      "title": "Clashing Through the Snow",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt40855841",
-      "tmdb_id": 1654581,
+      "imdb_id": "tt39316936",
+      "tmdb_id": 1611767,
       "id_match": "exact"
      },
      {
       "rank": 5,
+      "title": "AML S5 Presents: Rosalía",
+      "season": null,
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
+     },
+     {
+      "rank": 6,
       "title": "Oh. What. Fun.",
       "season": null,
       "year": 2025,
@@ -274,16 +283,16 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
-      "title": "The Beast",
+      "rank": 7,
+      "title": "Nayyi Navelli",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt29256561",
-      "tmdb_id": 1185344,
+      "imdb_id": "tt40855841",
+      "tmdb_id": 1654581,
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "Candy Cane Lane",
       "season": null,
       "year": 2023,
@@ -292,7 +301,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "title": "Project Hail Mary",
       "season": null,
       "year": 2026,
@@ -301,21 +310,12 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
-      "title": "The Mongoose",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt13611778",
-      "tmdb_id": 1294189,
-      "id_match": "exact"
-     },
-     {
       "rank": 10,
-      "title": "The Love Hypothesis",
+      "title": "The Beast",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt22526100",
-      "tmdb_id": 1032863,
+      "imdb_id": "tt29256561",
+      "tmdb_id": 1185344,
       "id_match": "exact"
      }
     ]
@@ -323,8 +323,8 @@
    "series": {
     "source_url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows",
     "period": [
-     "2026-12-14",
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-27"
     ],
     "stale": false,
     "items": [
@@ -394,15 +394,6 @@
      },
      {
       "rank": 8,
-      "title": "Campus Drivers",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39943756",
-      "tmdb_id": 303044,
-      "id_match": "exact"
-     },
-     {
-      "rank": 9,
       "title": "Off Campus",
       "season": null,
       "year": 2026,
@@ -411,12 +402,21 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
-      "title": "The Terminal List",
+      "rank": 9,
+      "title": "Nine to Six",
       "season": null,
-      "year": 2022,
-      "imdb_id": "tt11743610",
-      "tmdb_id": 120911,
+      "year": 2026,
+      "imdb_id": "tt41743360",
+      "tmdb_id": 310209,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Call Me Bae",
+      "season": null,
+      "year": 2024,
+      "imdb_id": "tt21908964",
+      "tmdb_id": 238108,
       "id_match": "exact"
      }
     ]
@@ -481,11 +481,11 @@
      },
      {
       "rank": 6,
-      "title": "The Dog Stars",
+      "title": "Jumanji: The Next Level",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt21285562",
-      "tmdb_id": 1384216,
+      "year": 2019,
+      "imdb_id": "tt7975244",
+      "tmdb_id": 512200,
       "id_match": "exact"
      },
      {
@@ -499,29 +499,29 @@
      },
      {
       "rank": 8,
-      "title": "Jumanji: The Next Level",
+      "title": "The Dog Stars",
       "season": null,
-      "year": 2019,
-      "imdb_id": "tt7975244",
-      "tmdb_id": 512200,
+      "year": 2026,
+      "imdb_id": "tt21285562",
+      "tmdb_id": 1384216,
       "id_match": "exact"
      },
      {
       "rank": 9,
+      "title": "Monsters University",
+      "season": null,
+      "year": 2013,
+      "imdb_id": "tt1453405",
+      "tmdb_id": 62211,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
       "title": "Die Hard",
       "season": null,
       "year": 1988,
       "imdb_id": "tt0095016",
       "tmdb_id": 562,
-      "id_match": "exact"
-     },
-     {
-      "rank": 10,
-      "title": "Forbidden Fruits",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt30691214",
-      "tmdb_id": 1450527,
       "id_match": "exact"
      }
     ]
@@ -545,11 +545,11 @@
      },
      {
       "rank": 2,
-      "title": "Animal Oddballs",
+      "title": "General Hospital",
       "season": null,
-      "year": 2026,
-      "imdb_id": "tt50930548",
-      "tmdb_id": 343816,
+      "year": 1963,
+      "imdb_id": "tt0056758",
+      "tmdb_id": 987,
       "id_match": "exact"
      },
      {
@@ -563,6 +563,15 @@
      },
      {
       "rank": 4,
+      "title": "The Golden Life",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt39602642",
+      "tmdb_id": 313137,
+      "id_match": "exact"
+     },
+     {
+      "rank": 5,
       "title": "ABC 20/20",
       "season": null,
       "year": null,
@@ -571,40 +580,31 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 5,
-      "title": "Disney Parks Magical Christmas Day Parade",
+      "rank": 6,
+      "title": "Animal Control",
       "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
+      "year": 2023,
+      "imdb_id": "tt21376524",
+      "tmdb_id": 214162,
+      "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
+      "title": "Animal Oddballs",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt50930548",
+      "tmdb_id": 343816,
+      "id_match": "exact"
+     },
+     {
+      "rank": 8,
       "title": "Crime in Progress",
       "season": null,
       "year": 2026,
       "imdb_id": "tt39219780",
       "tmdb_id": 308762,
       "id_match": "exact"
-     },
-     {
-      "rank": 7,
-      "title": "The Kardashians",
-      "season": null,
-      "year": 2022,
-      "imdb_id": "tt15791630",
-      "tmdb_id": 154521,
-      "id_match": "exact"
-     },
-     {
-      "rank": 8,
-      "title": "ABC World News Tonight With David Muir",
-      "season": null,
-      "year": 1948,
-      "imdb_id": "tt0184090",
-      "tmdb_id": 1770,
-      "id_match": "fuzzy"
      },
      {
       "rank": 9,
@@ -617,12 +617,12 @@
      },
      {
       "rank": 10,
-      "title": "Clint Eastwood: The Last Cowboy",
+      "title": "ABC World News Tonight With David Muir",
       "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
+      "year": 1948,
+      "imdb_id": "tt0184090",
+      "tmdb_id": 1770,
+      "id_match": "fuzzy"
      }
     ]
    }
