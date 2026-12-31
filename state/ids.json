@@ -563,6 +563,12 @@
   "tmdb_id": 672,
   "year": 2002
  },
+ "movie|harry potter and the deathly hallows part 1": {
+  "id_match": "exact",
+  "imdb_id": "tt0926084",
+  "tmdb_id": 12444,
+  "year": 2010
+ },
  "movie|harry potter and the goblet of fire": {
   "id_match": "exact",
   "imdb_id": "tt0330373",
@@ -790,6 +796,12 @@
   "imdb_id": "tt0107290",
   "tmdb_id": 329,
   "year": 1993
+ },
+ "movie|jurassic world rebirth": {
+  "id_match": "exact",
+  "imdb_id": "tt31036941",
+  "tmdb_id": 1234821,
+  "year": 2025
  },
  "movie|juror 2": {
   "id_match": "exact",
@@ -1024,6 +1036,12 @@
   "imdb_id": "tt3799694",
   "tmdb_id": 290250,
   "year": 2016
+ },
+ "movie|no country for old men": {
+  "id_match": "exact",
+  "imdb_id": "tt0477348",
+  "tmdb_id": 6977,
+  "year": 2007
  },
  "movie|nobody": {
   "id_match": "exact",
@@ -2326,6 +2344,12 @@
   "imdb_id": "tt21952924",
   "tmdb_id": 275139,
   "year": 2026
+ },
+ "tv|pitt": {
+  "id_match": "exact",
+  "imdb_id": "tt31938062",
+  "tmdb_id": 250307,
+  "year": 2025
  },
  "tv|planet weird": {
   "id_match": "exact",
