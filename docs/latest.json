@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:17:52-05:00",
+ "generated_at": "2026-12-31T20:55:17-05:00",
  "services": {
   "netflix": {
    "official": true,
@@ -289,8 +289,7 @@
       "year": 2026,
       "imdb_id": "tt40855841",
       "tmdb_id": 1654581,
-      "id_match": "exact",
-      "raw_title": "Nayyi Navelli (International Original – India)"
+      "id_match": "exact"
      },
      {
       "rank": 8,
@@ -317,8 +316,7 @@
       "year": 2026,
       "imdb_id": "tt29256561",
       "tmdb_id": 1185344,
-      "id_match": "exact",
-      "raw_title": "The Beast (International Original – UK)"
+      "id_match": "exact"
      }
     ]
    },
@@ -338,7 +336,7 @@
       "imdb_id": "tt27792190",
       "tmdb_id": 250670,
       "id_match": "fuzzy",
-      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns (International Original – Germany)"
+      "raw_title": "Maxton Hall—The World Between Us / Maxton Hall—Die Welt zwischen uns"
      },
      {
       "rank": 2,
@@ -392,8 +390,7 @@
       "year": 2020,
       "imdb_id": "tt12004706",
       "tmdb_id": 101352,
-      "id_match": "exact",
-      "raw_title": "Panchayat (International Original – India)"
+      "id_match": "exact"
      },
      {
       "rank": 8,
@@ -406,21 +403,21 @@
      },
      {
       "rank": 9,
-      "title": "Nine to Six (South Korea)",
+      "title": "Nine to Six",
       "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
+      "year": 2026,
+      "imdb_id": "tt41743360",
+      "tmdb_id": 310209,
+      "id_match": "exact"
      },
      {
       "rank": 10,
-      "title": "Call Me Bae (India)",
+      "title": "Call Me Bae",
       "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
+      "year": 2024,
+      "imdb_id": "tt21908964",
+      "tmdb_id": 238108,
+      "id_match": "exact"
      }
     ]
    }
@@ -557,24 +554,6 @@
      },
      {
       "rank": 3,
-      "title": "Killer on the Bridge: New Twist New Trial: IMPACT x Nightline",
-      "season": null,
-      "year": null,
-      "imdb_id": null,
-      "tmdb_id": null,
-      "id_match": "none"
-     },
-     {
-      "rank": 4,
-      "title": "The Golden Life",
-      "season": null,
-      "year": 2026,
-      "imdb_id": "tt39602642",
-      "tmdb_id": 313137,
-      "id_match": "exact"
-     },
-     {
-      "rank": 5,
       "title": "ABC 20/20",
       "season": null,
       "year": null,
@@ -583,25 +562,25 @@
       "id_match": "fuzzy"
      },
      {
-      "rank": 6,
-      "title": "Animal Control",
+      "rank": 4,
+      "title": "Killer on the Bridge: New Twist New Trial: IMPACT x Nightline",
       "season": null,
-      "year": 2023,
-      "imdb_id": "tt21376524",
-      "tmdb_id": 214162,
-      "id_match": "exact"
+      "year": null,
+      "imdb_id": null,
+      "tmdb_id": null,
+      "id_match": "none"
      },
      {
-      "rank": 7,
-      "title": "Animal Oddballs",
+      "rank": 5,
+      "title": "The Golden Life",
       "season": null,
       "year": 2026,
-      "imdb_id": "tt50930548",
-      "tmdb_id": 343816,
+      "imdb_id": "tt39602642",
+      "tmdb_id": 313137,
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 6,
       "title": "Crime in Progress",
       "season": null,
       "year": 2026,
@@ -610,7 +589,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 7,
       "title": "Best Medicine",
       "season": null,
       "year": 2026,
@@ -619,13 +598,31 @@
       "id_match": "exact"
      },
      {
-      "rank": 10,
+      "rank": 8,
       "title": "ABC World News Tonight With David Muir",
       "season": null,
       "year": 1948,
       "imdb_id": "tt0184090",
       "tmdb_id": 1770,
       "id_match": "fuzzy"
+     },
+     {
+      "rank": 9,
+      "title": "The Kardashians",
+      "season": null,
+      "year": 2022,
+      "imdb_id": "tt15791630",
+      "tmdb_id": 154521,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Animal Oddballs",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt50930548",
+      "tmdb_id": 343816,
+      "id_match": "exact"
      }
     ]
    }
@@ -821,6 +818,15 @@
       "year": 2021,
       "imdb_id": "tt14218830",
       "tmdb_id": 125935,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
+      "title": "Planet Weird",
+      "season": null,
+      "year": 2025,
+      "imdb_id": "tt34902642",
+      "tmdb_id": 283143,
       "id_match": "exact"
      }
     ]
@@ -1045,6 +1051,15 @@
     "items": [
      {
       "rank": 1,
+      "title": "The Weight",
+      "season": null,
+      "year": 2026,
+      "imdb_id": "tt10794054",
+      "tmdb_id": 1433583,
+      "id_match": "exact"
+     },
+     {
+      "rank": 2,
       "title": "Heart of the Beast",
       "season": null,
       "year": 2026,
@@ -1053,7 +1068,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 2,
+      "rank": 3,
       "title": "Coyote vs. Acme",
       "season": null,
       "year": 2026,
@@ -1062,7 +1077,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 3,
+      "rank": 4,
       "title": "By Any Means",
       "season": null,
       "year": 2026,
@@ -1071,7 +1086,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 4,
+      "rank": 5,
       "title": "One Mile: Chapter One",
       "season": null,
       "year": 2026,
@@ -1080,7 +1095,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 5,
+      "rank": 6,
       "title": "One Mile: Chapter Two",
       "season": null,
       "year": 2026,
@@ -1089,7 +1104,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 6,
+      "rank": 7,
       "title": "The Family",
       "season": null,
       "year": 2013,
@@ -1098,7 +1113,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 7,
+      "rank": 8,
       "title": "No Country for Old Men",
       "season": null,
       "year": 2007,
@@ -1107,7 +1122,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 8,
+      "rank": 9,
       "title": "Frosty the Snowman",
       "season": null,
       "year": 1969,
@@ -1116,7 +1131,7 @@
       "id_match": "exact"
      },
      {
-      "rank": 9,
+      "rank": 10,
       "title": "Flight",
       "season": null,
       "year": 2012,
@@ -1413,6 +1428,15 @@
      },
      {
       "rank": 9,
+      "title": "The Real Housewives of NYC After Show Podcast",
+      "season": null,
+      "year": 2026,
+      "imdb_id": null,
+      "tmdb_id": 339246,
+      "id_match": "exact"
+     },
+     {
+      "rank": 10,
       "title": "Dateline",
       "season": null,
       "year": 1992,
