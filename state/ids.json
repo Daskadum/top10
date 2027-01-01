@@ -305,6 +305,12 @@
   "tmdb_id": 519182,
   "year": 2024
  },
+ "movie|devil wears prada 2": {
+  "id_match": "exact",
+  "imdb_id": "tt33612209",
+  "tmdb_id": 1314481,
+  "year": 2026
+ },
  "movie|diary of a wimpy kid christmas the getaway": {
   "id_match": "exact",
   "imdb_id": "tt48503221",
@@ -557,6 +563,12 @@
   "tmdb_id": 1192548,
   "year": 2023
  },
+ "movie|happy new year charlie brown": {
+  "id_match": "exact",
+  "imdb_id": "tt0123099",
+  "tmdb_id": 51940,
+  "year": 1986
+ },
  "movie|harry potter and the chamber of secrets": {
   "id_match": "exact",
   "imdb_id": "tt0295297",
@@ -568,6 +580,12 @@
   "imdb_id": "tt0926084",
   "tmdb_id": 12444,
   "year": 2010
+ },
+ "movie|harry potter and the deathly hallows part 2": {
+  "id_match": "exact",
+  "imdb_id": "tt1201607",
+  "tmdb_id": 12445,
+  "year": 2011
  },
  "movie|harry potter and the goblet of fire": {
   "id_match": "exact",
@@ -1049,6 +1067,12 @@
   "tmdb_id": 615457,
   "year": 2021
  },
+ "movie|nosferatu": {
+  "id_match": "exact",
+  "imdb_id": "tt5040012",
+  "tmdb_id": 426063,
+  "year": 2024
+ },
  "movie|obsession": {
   "id_match": "exact",
   "imdb_id": "tt37287335",
@@ -1510,6 +1534,18 @@
   "imdb_id": "tt1430132",
   "tmdb_id": 76170,
   "year": 2013
+ },
+ "movie|woman in the yard": {
+  "id_match": "exact",
+  "imdb_id": "tt31314296",
+  "tmdb_id": 1244944,
+  "year": 2025
+ },
+ "movie|zootopia 2": {
+  "id_match": "exact",
+  "imdb_id": "tt26443597",
+  "tmdb_id": 1084242,
+  "year": 2025
  },
  "tv|1000lb sisters": {
   "id_match": "exact",
@@ -2111,6 +2147,12 @@
   "tmdb_id": 4238,
   "year": 1998
  },
+ "tv|landman": {
+  "id_match": "exact",
+  "imdb_id": "tt14186672",
+  "tmdb_id": 157741,
+  "year": 2024
+ },
  "tv|last week tonight with john oliver": {
   "id_match": "exact",
   "imdb_id": "tt3530232",
@@ -2686,6 +2728,12 @@
   "imdb_id": "tt33332385",
   "tmdb_id": 270476,
   "year": 2026
+ },
+ "tv|wife swap the real housewives edition": {
+  "id_match": "exact",
+  "imdb_id": "tt36849816",
+  "tmdb_id": 290885,
+  "year": 2025
  },
  "tv|will trent": {
   "id_match": "exact",
