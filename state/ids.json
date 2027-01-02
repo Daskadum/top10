@@ -221,6 +221,12 @@
   "tmdb_id": 1022964,
   "year": 2023
  },
+ "movie|cars": {
+  "id_match": "exact",
+  "imdb_id": "tt0317219",
+  "tmdb_id": 920,
+  "year": 2006
+ },
  "movie|cat in the hat": {
   "id_match": "exact",
   "imdb_id": "tt2321555",
@@ -845,6 +851,12 @@
   "tmdb_id": 803796,
   "year": 2025
  },
+ "movie|kung fu panda 4": {
+  "id_match": "exact",
+  "imdb_id": "tt21692408",
+  "tmdb_id": 1011985,
+  "year": 2024
+ },
  "movie|last holiday": {
   "id_match": "exact",
   "imdb_id": "tt0408985",
@@ -1073,6 +1085,12 @@
   "tmdb_id": 426063,
   "year": 2024
  },
+ "movie|notebook": {
+  "id_match": "exact",
+  "imdb_id": "tt0332280",
+  "tmdb_id": 11036,
+  "year": 2004
+ },
  "movie|obsession": {
   "id_match": "exact",
   "imdb_id": "tt37287335",
@@ -1192,6 +1210,12 @@
   "imdb_id": "tt12042730",
   "tmdb_id": 687163,
   "year": 2026
+ },
+ "movie|ratatouille": {
+  "id_match": "exact",
+  "imdb_id": "tt0382932",
+  "tmdb_id": 2062,
+  "year": 2007
  },
  "movie|ray gunn": {
   "id_match": "exact",
@@ -2585,6 +2609,12 @@
   "tmdb_id": 332205,
   "year": 2026
  },
+ "tv|snapped": {
+  "id_match": "exact",
+  "imdb_id": "tt0429434",
+  "tmdb_id": 10184,
+  "year": 2004
+ },
  "tv|sopranos": {
   "id_match": "exact",
   "imdb_id": "tt0141842",
@@ -2608,6 +2638,12 @@
   "imdb_id": "tt22003362",
   "tmdb_id": 216562,
   "year": 2023
+ },
+ "tv|spidey and his amazing friends": {
+  "id_match": "exact",
+  "imdb_id": "tt10862280",
+  "tmdb_id": 127635,
+  "year": 2021
  },
  "tv|spongebob squarepants": {
   "id_match": "exact",
